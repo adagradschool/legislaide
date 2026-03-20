@@ -1,0 +1,225 @@
+{"section_role":"operative","section_role_reason":"The section lists activities and structures exempt from zoning permit requirements and imposes related conditions.","defined_terms":[],"regulatory_actions":[{"action_type":"exempt","subject":"accessory dwelling units and junior accessory dwelling units","entity":"property owners and applicants","conditions":"Zoning permit requirements of this chapter do not apply, but the units must be designed in compliance with Section 36.12.60 through Section 36.12.120.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"one-story detached accessory structures used as sheds, playhouses, and similar uses","entity":"property owners and applicants","conditions":"Exempt if floor area does not exceed 120 square feet, the structure is not required to have building or grading permits under Chapter 8 of the City Code, the floor area still counts toward allowed parcel floor area, and the structure complies with Section 36.12.35.","threshold":{"type":"size","value":120,"unit":"square_feet"}},{"action_type":"permit","subject":"communication facilities and antennas","entity":"facility operators and applicants","conditions":"Allowed in all zoning districts if subject to a development review permit under Section 36.44.45, compliant with applicable district development standards, proposed within a city zoning district, and not in the city's rights-of-way; this allowance is limited by state and federal law.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"communication facilities and antennas","entity":"facility operators and applicants","conditions":"Prohibited on any R1 or R2 zoned property used primarily for a single-family residence.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"decks, platforms, on-site paths, and driveways","entity":"property owners and applicants","conditions":"Exempt if not required to have building or grading permits under Chapter 8 of the City Code and not over any basement or story below.","threshold":{"type":"height","value":18,"unit":"inches"}},{"action_type":"exempt","subject":"dual urban opportunity development","entity":"property owners and applicants","conditions":"Zoning permit requirements do not apply, but the development must be designed in compliance with Section 36.13.10 through 36.13.45.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"emergency shelters","entity":"shelter operators and applicants","conditions":"Exempt from all planning permits except conditional or provisional use permits when required by the applicable zoning district.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"fences on interior lots in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt when located within the required front yard.","threshold":{"type":"height","value":3,"unit":"feet"}},{"action_type":"exempt","subject":"fences on interior lots in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt when located on rear or side property lines outside the required front yard.","threshold":{"type":"height","value":6,"unit":"feet"}},{"action_type":"exempt","subject":"corner-lot fences and related entry features in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt only within the height, location, visibility-area, and setback limits described in subsection g and illustrated in Figure 36.06-1.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"electric vehicle charging stations","entity":"property owners and applicants","conditions":"Permitted in all zoning districts subject to Chapter 8 of the City Code.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"governmental activities on government-owned or government-leased land","entity":"the city, the state, state agencies, and the federal government","conditions":"Exempt when conducted on land owned or leased by a governmental agency.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"installation of irrigation lines","entity":"property owners and applicants","conditions":"Exempt from zoning permit requirements.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"interior alterations","entity":"property owners and applicants","conditions":"Exempt if the work does not increase gross floor area within the structure and does not change the permitted use of the structure.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"ordinary repairs and maintenance","entity":"property owners and applicants","conditions":"Exempt if the work does not change the approved land use, add to, enlarge, or expand the structure, and any exterior repairs use the same materials and design as the original.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"retaining walls retaining earth only","entity":"property owners and applicants","conditions":"Exempt if not required by Chapter 8 of the City Code to have a grading permit.","threshold":{"type":"height","value":18,"unit":"inches"}},{"action_type":"exempt","subject":"public school facilities","entity":"public school facility providers","conditions":"Exempt when in compliance with Government Code § 53091, et seq., except where a site is proposed to be occupied exclusively by nonclassroom facilities.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"construction or remodeling of single-family dwellings and duplexes in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt for construction of four or fewer single-family dwellings or two duplexes, and for remodeling of single-family dwellings or duplexes, if the proposed development complies with all applicable provisions of this chapter except as provided in Sections 36.10.30, 36.10.55, and 36.10.80.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"solar collection systems on existing structures","entity":"property owners and applicants","conditions":"Exempt if the collectors are screened from ground-level public view when at ground level or, if roof-mounted, mounted at approximately the same angle as the roof; they must comply with district height limits.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"spas, hot tubs, fish ponds, and similar features","entity":"property owners and applicants","conditions":"Exempt when within the section's stated surface-area, water-volume, and depth limits.","threshold":{"type":"size","value":120,"unit":"square_feet"}},{"action_type":"permit","subject":"underground or overhead utility installations and maintenance","entity":"public utilities, public agencies, and private companies determined by the city to fulfill a public function","conditions":"Permitted in any zoning district for utility infrastructure, but not for occupiable or storage structures.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"procedural","subject":"electrical transmission line routes","entity":"public utilities, public agencies, and qualifying private companies","conditions":"Council review and approval is required before acquisition of rights-of-way for electrical transmission lines having the stated potential or more.","threshold":{"type":"quantity","value":50000,"unit":"volts"}}],"topics":["zoning_permit_exemptions","accessory_uses","communication_facilities","fence_standards","residential_development","utility_infrastructure"],"cross_references":[{"target_raw":"Section 36.60.05","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.05","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines accessory dwelling units referenced in subsection a."},{"target_raw":"Section 36.60.23","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.23","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines junior accessory dwelling units referenced in subsection a."},{"target_raw":"Section 36.12.60 through Section 36.12.120","target_canonical":{"kind":"range","chapter":"36","article":null,"division":null,"section":null,"range_start":"36.12.60","range_end":"36.12.120","jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Sets design-compliance requirements for accessory dwelling units and junior accessory dwelling units."},{"target_raw":"Chapter 8 (Buildings) of the City Code","target_canonical":{"kind":"container","chapter":"8","article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Determines whether several listed improvements remain exempt and governs electric vehicle charging stations."},{"target_raw":"Section 36.12.35","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.35","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Imposes development standards on exempt small accessory structures."},{"target_raw":"Section 36.60.03","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.03","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines communication facilities and antennas."},{"target_raw":"Section 36.44.45","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.44.45","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"procedural","context":"Requires a development review permit for communication facilities and antennas."},{"target_raw":"Government Code § 65850.6(b)","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"65850.6(b)","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"Lists aspects to be considered for proposed communication facilities."},{"target_raw":"Section 36.30.11","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.30.11","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines dual urban opportunity development."},{"target_raw":"Section 36.13.10 through 36.13.45","target_canonical":{"kind":"range","chapter":"36","article":null,"division":null,"section":null,"range_start":"36.13.10","range_end":"36.13.45","jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Sets design-compliance requirements for dual urban opportunity development."},{"target_raw":"Section 36.60.13","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.13","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines emergency shelters."},{"target_raw":"Figure 36.06-1","target_canonical":{"kind":"internal","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Illustrates fence and wall height and location limits for exemptions in R1 and R2 districts."},{"target_raw":"Government Code § 53091, et seq.","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"53091","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"Conditions the exemption for public school facilities and states an exception for nonclassroom sites."},{"target_raw":"36.10.30 (Development Review Required, R1 Zone)","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.30","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Limits the exemption for single-family development in the R1 zone."},{"target_raw":"36.10.55 (Development Review Required, R2 Zone)","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.55","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Limits the exemption for duplex or residential development in the R2 zone."},{"target_raw":"36.10.80 (Development Review Required, R3 Zone)","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.80","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Listed as an exception to the residential-development exemption."}],"savings_clause":{"present":true,"text":"unless prohibited by state and/or federal law","scope":"both"},"ordinance_history":[{"ordinance":"Ord. No. 18.13","section_ref":"§ 1","date":"12/10/13"},{"ordinance":"Ord. No. 3.17","section_ref":"§ 3","date":"4/25/17"},{"ordinance":"Ord. No. 20.19","section_ref":"§ 3","date":"12/10/19"},{"ordinance":"Ord. No. 11.20","section_ref":"§ 2","date":"11/10/20"},{"ordinance":"Ord. No. 4.22","section_ref":"§ 2","date":"4/12/22"},{"ordinance":"Ord. No. 4.2024","section_ref":"§ 2","date":"4/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03b2-aa73-77d3-9566-1e9407535cd8
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE III. — GENERAL REGULATIONS, SPECIAL PROVISIONS, EXCEPTIONS AND INTERPRETATIONS > DIVISION 2. — ALLOWABLE LAND USES AND PERMIT REQUIREMENTS
+
+Section ID: PTIITHCO_CH36ZO_ARTIIIGERESPPREXIN_DIV2ALLAUSPERE_S36.06.50EXZOPERE
+Section title: SEC. 36.06.50.
+Section subtitle: Exemptions from zoning permit requirements.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.06.50.
+
+## Exemptions from zoning permit requirements.
+
+The zoning permit requirements of this Chapter do not apply to the following activities,
+land uses and structures except as otherwise provided below.
+
+a.
+
+Accessory dwelling units and junior accessory dwelling units. Accessory dwelling units, as defined in Section 36.60.05, or junior accessory dwelling units, as defined in Section 36.60.23, shall be designed in compliance with Section 36.12.60 through Section 36.12.120.
+
+b.
+
+Accessory structures with less than one hundred twenty (120) square feet in floor
+area. One (1) story detached structures used as tool and storage sheds, playhouses and
+similar uses, provided the floor area does not exceed one hundred twenty (120) square
+feet, and the structure is not required to have building or grading permits by Chapter 8 (Buildings) of the City Code. However, the floor area shall count toward the allowed
+floor area for the parcel, and the structure(s) shall comply with Section 36.12.35.
+
+c.
+
+Antennas, communication facilities. Communication facilities and antennas, as defined in Section 36.60.03, are allowed in all zoning districts subject to a development review permit (Section
+36.44.45), unless prohibited by state and/or federal law, and shall comply with the
+development standards for the applicable district, except that they are prohibited
+on any R1 or R2 zoned property used primarily for a single-family residence. This
+Section shall apply to any facility proposed within a city zoning district, excluding
+the city's rights-of-way. All of the aspects enumerated in Government Code § 65850.6(b)
+(which include, but are not limited to, aesthetics, design, height, location, bulk
+and size) will be considered given the facts and circumstances of each proposed facility
+and its compatibility with the neighborhood and adjacent uses.
+
+d.
+
+Decks, paths and driveways. Decks, platforms, on-site paths and driveways that are not required to have building
+or grading permits by Chapter 8 (Buildings) of the City Code and are not over eighteen (18) inches above natural
+grade and not over any basement or story below.
+
+e.
+
+Dual urban opportunity development. A dual urban opportunity development, as defined in Section 36.30.11, shall be designed
+in compliance with Section 36.13.10 through 36.13.45.
+
+f.
+
+Emergency shelters. Emergency shelters, as defined in Section 36.60.13, shall be exempt from all planning permits except a conditional or provisional use
+permits when required by the applicable zoning district.
+
+g.
+
+Fences—R1 and R2 zoning districts. The following types of fences in the R1 and R2 zoning districts are exempt from zoning
+permit requirements. Allowed fence heights and locations are illustrated in Figure
+36.06-1 (Fence and Wall Standards).
+
+1.
+
+Interior lots. Fences up to three (3) feet in height when located within the required front yard,
+or up to six (6) feet in height located on rear or side property lines outside the
+required front yard, and entry features over front yard gates (e.g., open-latticed
+arbors and trellises) not exceeding eight (8) feet in height, three (3) feet in depth
+or five (5) feet in width, when located within the required front yard.
+
+2.
+
+Corner lots.
+
+(a)
+
+Fences up to three (3) feet in height within the required front yard and traffic safety
+visibility areas—front and side (or rear). The front traffic safety visibility area
+is formed by measuring thirty-five (35) feet from the intersection of the street side
+property line and the front property line of the corner parcel, along both property
+lines, and then connecting the two (2) points across the corner of the lot;
+
+(b)
+
+Entry features over front yard gates (e.g., open-latticed arbors and trellises), not
+exceeding eight (8) feet in height, three (3) feet in depth or five (5) feet in width,
+when located within the required front yard but outside the traffic safety visibility
+areas; and
+
+(c)
+
+Fences up to six (6) feet in height located on rear and side property lines outside
+the required front yard and traffic safety visibility areas, and at least five (5)
+feet from the street side property line. Further, fences over three (3) feet in height
+adjacent to the side street property line shall be set back where the side street
+fence approaches an adjacent lot's front yard in order to create a side (or rear)
+triangular traffic safety visibility area for the adjacent lot at the side (or rear)
+of the corner parcel. This triangle is formed by measuring ten (10) feet from the
+intersection of the street side property line of the corner parcel and the side property
+line of the adjacent parcel, along both property lines, and then connecting the two
+(2) points across the corner parcel. See Figure 36.06-1.
+
+Figure 36.06-1
+
+FENCE AND WALL STANDARDS
+
+(For Reference Only)
+
+h.
+
+Electric vehicle charging stations. Electric vehicle charging stations are permitted in all zoning districts subject
+to Chapter 8 of the City Code.
+
+i.
+
+Governmental activities. Activities of the city, state or an agency of the state or the federal government
+on land owned or leased by a governmental agency.
+
+j.
+
+Irrigation. The installation of irrigation lines.
+
+k.
+
+Interior remodeling. Interior alterations that do not result in an increase in the gross floor area within
+the structure, or a change in the permitted use of the structure.
+
+l.
+
+Repairs and maintenance. Ordinary repairs and maintenance, if the work does not result in any change in the
+approved land use of the site or structure, or the addition to, enlargement or expansion
+of the structure, and if any exterior repairs employ the same materials and design
+as the original.
+
+m.
+
+Retaining walls. Retaining walls (retaining earth only) that result in grade changes of eighteen (18)
+inches or less and are not required by Chapter 8 of the City Code to have a grading permit.
+
+n.
+
+School facilities. Public school facilities, in compliance with Government Code § 53091, et seq., except
+where a site is proposed to be occupied exclusively by nonclassroom facilities.
+
+o.
+
+Single- and two (2) family dwellings. The construction of four (4) or fewer single-family dwellings or two (2) duplexes
+and the remodeling of single-family or duplexes in the R1 and R2 zoning districts,
+provided that the proposed development is in compliance with all applicable provisions
+of this Chapter, except as provided in Sections 36.10.30 (Development Review Required, R1 Zone), 36.10.55 (Development Review Required, R2 Zone) and 36.10.80 (Development Review Required, R3 Zone).
+
+p.
+
+Solar collectors. The addition of solar collection systems to the roofs of existing structures, provided
+that the collectors are located on the ground level and screened from ground-level
+public view or, if roof-mounted, are mounted at approximately the same angle as the
+roof. Solar collectors must comply with the height limitations of the zoning district
+in which they are located.
+
+q.
+
+Spas, hot tubs and fish ponds. Spas, hot tubs, ponds, etc., that do not exceed one hundred twenty (120) square feet
+in total surface area, including related equipment, contain more than two thousand
+(2,000) gallons of water, or exceed three (3) feet in depth.
+
+r.
+
+Utilities. The erection, construction, alteration or maintenance by a public utility, public
+agency or private company determined by the city to fulfill a public function of underground
+or overhead utilities (i.e., water, gas, electric, telecommunication, supply or disposal
+systems, including wires, mains, drains, sewers, pipes, conduits, cables, fire-alarm
+boxes, police call boxes, traffic signals, hydrants, etc.), but not including occupiable
+or storage structures, shall be permitted in any zoning district, provided that the
+route of any electrical transmission line(s) having the potential of fifty thousand
+(50,000) volts or more shall be subject to council review and approval prior to acquisition
+of rights-of-way.
+
+(Ord. No. 18.13, § 1, 12/10/13; Ord. No. 3.17, § 3, 4/25/17; Ord. No. 20.19, § 3, 12/10/19; Ord. No. 11.20, § 2, 11/10/20; Ord. No. 4.22, § 2, 4/12/22; Ord. No. 4.2024, § 2, 4/23/24.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"The section lists activities and structures exempt from zoning permit requirements and imposes related conditions.","defined_terms":[],"regulatory_actions":[{"action_type":"exempt","subject":"accessory dwelling units and junior accessory dwelling units","entity":"property owners and applicants","conditions":"Zoning permit requirements of this chapter do not apply, but the units must be designed in compliance with Section 36.12.60 through Section 36.12.120.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"one-story detached accessory structures used as sheds, playhouses, and similar uses","entity":"property owners and applicants","conditions":"Exempt if floor area does not exceed 120 square feet, the structure is not required to have building or grading permits under Chapter 8 of the City Code, the floor area still counts toward allowed parcel floor area, and the structure complies with Section 36.12.35.","threshold":{"type":"size","value":120,"unit":"square_feet"}},{"action_type":"permit","subject":"communication facilities and antennas","entity":"facility operators and applicants","conditions":"Allowed in all zoning districts if subject to a development review permit under Section 36.44.45, compliant with applicable district development standards, proposed within a city zoning district, and not in the city's rights-of-way; this allowance is limited by state and federal law.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"communication facilities and antennas","entity":"facility operators and applicants","conditions":"Prohibited on any R1 or R2 zoned property used primarily for a single-family residence.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"decks, platforms, on-site paths, and driveways","entity":"property owners and applicants","conditions":"Exempt if not required to have building or grading permits under Chapter 8 of the City Code and not over any basement or story below.","threshold":{"type":"height","value":18,"unit":"inches"}},{"action_type":"exempt","subject":"dual urban opportunity development","entity":"property owners and applicants","conditions":"Zoning permit requirements do not apply, but the development must be designed in compliance with Section 36.13.10 through 36.13.45.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"emergency shelters","entity":"shelter operators and applicants","conditions":"Exempt from all planning permits except conditional or provisional use permits when required by the applicable zoning district.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"fences on interior lots in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt when located within the required front yard.","threshold":{"type":"height","value":3,"unit":"feet"}},{"action_type":"exempt","subject":"fences on interior lots in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt when located on rear or side property lines outside the required front yard.","threshold":{"type":"height","value":6,"unit":"feet"}},{"action_type":"exempt","subject":"corner-lot fences and related entry features in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt only within the height, location, visibility-area, and setback limits described in subsection g and illustrated in Figure 36.06-1.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"electric vehicle charging stations","entity":"property owners and applicants","conditions":"Permitted in all zoning districts subject to Chapter 8 of the City Code.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"governmental activities on government-owned or government-leased land","entity":"the city, the state, state agencies, and the federal government","conditions":"Exempt when conducted on land owned or leased by a governmental agency.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"installation of irrigation lines","entity":"property owners and applicants","conditions":"Exempt from zoning permit requirements.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"interior alterations","entity":"property owners and applicants","conditions":"Exempt if the work does not increase gross floor area within the structure and does not change the permitted use of the structure.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"ordinary repairs and maintenance","entity":"property owners and applicants","conditions":"Exempt if the work does not change the approved land use, add to, enlarge, or expand the structure, and any exterior repairs use the same materials and design as the original.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"retaining walls retaining earth only","entity":"property owners and applicants","conditions":"Exempt if not required by Chapter 8 of the City Code to have a grading permit.","threshold":{"type":"height","value":18,"unit":"inches"}},{"action_type":"exempt","subject":"public school facilities","entity":"public school facility providers","conditions":"Exempt when in compliance with Government Code § 53091, et seq., except where a site is proposed to be occupied exclusively by nonclassroom facilities.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"construction or remodeling of single-family dwellings and duplexes in R1 and R2 zoning districts","entity":"property owners and applicants","conditions":"Exempt for construction of four or fewer single-family dwellings or two duplexes, and for remodeling of single-family dwellings or duplexes, if the proposed development complies with all applicable provisions of this chapter except as provided in Sections 36.10.30, 36.10.55, and 36.10.80.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"solar collection systems on existing structures","entity":"property owners and applicants","conditions":"Exempt if the collectors are screened from ground-level public view when at ground level or, if roof-mounted, mounted at approximately the same angle as the roof; they must comply with district height limits.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"spas, hot tubs, fish ponds, and similar features","entity":"property owners and applicants","conditions":"Exempt when within the section's stated surface-area, water-volume, and depth limits.","threshold":{"type":"size","value":120,"unit":"square_feet"}},{"action_type":"permit","subject":"underground or overhead utility installations and maintenance","entity":"public utilities, public agencies, and private companies determined by the city to fulfill a public function","conditions":"Permitted in any zoning district for utility infrastructure, but not for occupiable or storage structures.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"procedural","subject":"electrical transmission line routes","entity":"public utilities, public agencies, and qualifying private companies","conditions":"Council review and approval is required before acquisition of rights-of-way for electrical transmission lines having the stated potential or more.","threshold":{"type":"quantity","value":50000,"unit":"volts"}}],"topics":["zoning_permit_exemptions","accessory_uses","communication_facilities","fence_standards","residential_development","utility_infrastructure"],"cross_references":[{"target_raw":"Section 36.60.05","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.05","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines accessory dwelling units referenced in subsection a."},{"target_raw":"Section 36.60.23","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.23","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines junior accessory dwelling units referenced in subsection a."},{"target_raw":"Section 36.12.60 through Section 36.12.120","target_canonical":{"kind":"range","chapter":"36","article":null,"division":null,"section":null,"range_start":"36.12.60","range_end":"36.12.120","jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Sets design-compliance requirements for accessory dwelling units and junior accessory dwelling units."},{"target_raw":"Chapter 8 (Buildings) of the City Code","target_canonical":{"kind":"container","chapter":"8","article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Determines whether several listed improvements remain exempt and governs electric vehicle charging stations."},{"target_raw":"Section 36.12.35","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.35","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Imposes development standards on exempt small accessory structures."},{"target_raw":"Section 36.60.03","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.03","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines communication facilities and antennas."},{"target_raw":"Section 36.44.45","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.44.45","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"procedural","context":"Requires a development review permit for communication facilities and antennas."},{"target_raw":"Government Code § 65850.6(b)","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"65850.6(b)","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"Lists aspects to be considered for proposed communication facilities."},{"target_raw":"Section 36.30.11","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.30.11","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines dual urban opportunity development."},{"target_raw":"Section 36.13.10 through 36.13.45","target_canonical":{"kind":"range","chapter":"36","article":null,"division":null,"section":null,"range_start":"36.13.10","range_end":"36.13.45","jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Sets design-compliance requirements for dual urban opportunity development."},{"target_raw":"Section 36.60.13","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.60.13","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Defines emergency shelters."},{"target_raw":"Figure 36.06-1","target_canonical":{"kind":"internal","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Illustrates fence and wall height and location limits for exemptions in R1 and R2 districts."},{"target_raw":"Government Code § 53091, et seq.","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"53091","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"Conditions the exemption for public school facilities and states an exception for nonclassroom sites."},{"target_raw":"36.10.30 (Development Review Required, R1 Zone)","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.30","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Limits the exemption for single-family development in the R1 zone."},{"target_raw":"36.10.55 (Development Review Required, R2 Zone)","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.55","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Limits the exemption for duplex or residential development in the R2 zone."},{"target_raw":"36.10.80 (Development Review Required, R3 Zone)","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.80","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Listed as an exception to the residential-development exemption."}],"savings_clause":{"present":true,"text":"unless prohibited by state and/or federal law","scope":"both"},"ordinance_history":[{"ordinance":"Ord. No. 18.13","section_ref":"§ 1","date":"12/10/13"},{"ordinance":"Ord. No. 3.17","section_ref":"§ 3","date":"4/25/17"},{"ordinance":"Ord. No. 20.19","section_ref":"§ 3","date":"12/10/19"},{"ordinance":"Ord. No. 11.20","section_ref":"§ 2","date":"11/10/20"},{"ordinance":"Ord. No. 4.22","section_ref":"§ 2","date":"4/12/22"},{"ordinance":"Ord. No. 4.2024","section_ref":"§ 2","date":"4/23/24"}]}
+tokens used
+22,304

@@ -1,0 +1,72 @@
+{"provision_type":"operative","action_type":"amend","target_code":"Government Code Section 66335","regulatory_subject":"junior accessory dwelling unit permit processing and local permitting limits","regulatory_entity":"permitting agency, local agency, city, or county","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"An application for a permit pursuant to this article shall, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits, be considered ministerially, without discretionary review or a hearing. No local ordinance, policy, or regulation, other than a junior accessory dwelling unit ordinance consistent with this article, shall be the basis for the delay or denial of a building permit or a use permit under this section."},"local_regulation_references":["notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits","No local ordinance, policy, or regulation, other than a junior accessory dwelling unit ordinance consistent with this article, shall be the basis for the delay or denial of a building permit or a use permit under this section.","A city or county shall provide that the right of appeal is to the governing body or, at their option, the planning commission, or both."],"thresholds":[{"type":"time","value":15,"unit":"business days","description":"deadline for the permitting agency to determine whether a junior accessory dwelling unit application is complete and provide written notice"},{"type":"time","value":60,"unit":"days","description":"deadline to approve or deny a completed application to create or serve a junior accessory dwelling unit when there is an existing single-family dwelling on the lot"},{"type":"time","value":60,"unit":"business days","description":"deadline for the permitting agency to provide a final written determination on an applicant's written appeal"}],"summary":"This section amends Government Code Section 66335 to require ministerial processing of junior accessory dwelling unit permits, impose application and appeal timelines, and bar inconsistent local rules from delaying or denying permits."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0427-955f-7681-ab13-49c5eb17e749
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 11.
+Chunk id: SB543_sec_11
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 11.
+Section 66335 of the Government Code is amended to read:
+66335.
+(a) (1) An application for a permit pursuant to this article shall, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits, be considered ministerially, without discretionary review or a hearing.
+(2) (A) A permitting agency shall determine whether an application to create or serve a junior accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.
+(B) If the permitting agency determines an
+application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete. The list and description shall be provided with the written notice required by subparagraph (A).
+(C) After receiving a notice that the application was incomplete, an applicant may cure and address the items that are deemed to be incomplete by the permitting agency.
+(D) In the review of an application submitted pursuant to subparagraph (C), the permitting agency shall not require the application to include an item that was not included in the list required by subparagraph (B).
+(E) If an applicant submits an application pursuant to subparagraph (C),
+the permitting agency shall determine whether the additional application has remedied all incomplete items listed in the determination issued pursuant to subparagraph (B). This additional application is subject to the timelines and requirements specified in subparagraph (A).
+(F) If a permitting agency does not make a timely determination as required by this paragraph, the application or resubmitted application shall be deemed to be complete for the purposes of this section.
+(3) The permitting agency shall either approve or deny the application to create or serve a junior accessory dwelling unit within 60 days from the date the local agency receives a completed application if there is an existing single-family dwelling on the lot.
+(4) If the permit application to create or serve a junior accessory dwelling unit is submitted with a permit application to create or serve a new single-family dwelling on the lot, the permitting agency may delay approving or denying the permit application for the junior accessory dwelling unit until the permitting agency approves or denies the permit application to create or serve the new single-family dwelling, but the application to create or serve the junior accessory dwelling unit shall still be considered ministerially without discretionary review or a hearing.
+(5) If the applicant requests a delay, the 60-day time period shall be tolled for the period of the delay.
+(b) If a permitting agency denies an application for a junior accessory dwelling unit pursuant to
+subdivision (a), the permitting agency shall, within the time period described in subdivision (a), return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant.
+(c) A local agency may charge a fee to reimburse the local agency for costs incurred in connection with the issuance of a permit pursuant to this article.
+(d) No local ordinance, policy, or regulation, other than a junior accessory dwelling unit ordinance consistent with this article, shall be the basis for the delay or denial of a building permit or a use permit under this section.
+(e) (1) If a
+permit application is determined to be incomplete under paragraph (2) of subdivision (a) or denied under paragraph (3) of subdivision (a), the permitting agency shall provide a process for the applicant to appeal that decision in writing to the governing body of the agency or, if there is no governing body, to the director of the agency, as provided by that agency. A city or county shall provide that the right of appeal is to the governing body or, at their option, the planning commission, or both.
+(2) A permitting agency on the appeal shall provide a final written determination by not later than 60 business days after receipt of the applicant’s written appeal. The fact that an appeal is permitted to both the planning commission and to the governing body does not extend the 60-business-day period.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"operative","action_type":"amend","target_code":"Government Code Section 66335","regulatory_subject":"junior accessory dwelling unit permit processing and local permitting limits","regulatory_entity":"permitting agency, local agency, city, or county","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"An application for a permit pursuant to this article shall, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits, be considered ministerially, without discretionary review or a hearing. No local ordinance, policy, or regulation, other than a junior accessory dwelling unit ordinance consistent with this article, shall be the basis for the delay or denial of a building permit or a use permit under this section."},"local_regulation_references":["notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits","No local ordinance, policy, or regulation, other than a junior accessory dwelling unit ordinance consistent with this article, shall be the basis for the delay or denial of a building permit or a use permit under this section.","A city or county shall provide that the right of appeal is to the governing body or, at their option, the planning commission, or both."],"thresholds":[{"type":"time","value":15,"unit":"business days","description":"deadline for the permitting agency to determine whether a junior accessory dwelling unit application is complete and provide written notice"},{"type":"time","value":60,"unit":"days","description":"deadline to approve or deny a completed application to create or serve a junior accessory dwelling unit when there is an existing single-family dwelling on the lot"},{"type":"time","value":60,"unit":"business days","description":"deadline for the permitting agency to provide a final written determination on an applicant's written appeal"}],"summary":"This section amends Government Code Section 66335 to require ministerial processing of junior accessory dwelling unit permits, impose application and appeal timelines, and bar inconsistent local rules from delaying or denying permits."}
+tokens used
+12,809

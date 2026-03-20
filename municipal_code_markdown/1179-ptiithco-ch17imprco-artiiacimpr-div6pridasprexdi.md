@@ -1,0 +1,14 @@
+---
+row: 1179
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTIITHCO_CH17IMPRCO_ARTIIACIMPR_DIV6PRIDASPREXDI"
+node_id: "PTIITHCO_CH17IMPRCO_ARTIIACIMPR_DIV6PRIDASPREXDI"
+title: "DIVISION 6."
+subtitle: "PROJECT IDENTIFICATION AND ASSESSMENT PROCEDURE FOR EXISTING DISTRICTS"
+node_type: "division"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# DIVISION 6.
+
+## PROJECT IDENTIFICATION AND ASSESSMENT PROCEDURE FOR EXISTING DISTRICTS

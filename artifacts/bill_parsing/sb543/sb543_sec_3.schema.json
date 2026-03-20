@@ -1,0 +1,201 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "provision_type",
+    "action_type",
+    "target_code",
+    "regulatory_subject",
+    "regulatory_entity",
+    "defined_terms",
+    "preemption_scope",
+    "local_regulation_references",
+    "thresholds",
+    "summary"
+  ],
+  "properties": {
+    "provision_type": {
+      "type": "string",
+      "enum": [
+        "finding",
+        "definition",
+        "operative",
+        "applicability",
+        "preemption",
+        "severability",
+        "effective_date",
+        "other"
+      ]
+    },
+    "action_type": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "mandate",
+            "prohibit",
+            "permit",
+            "preempt",
+            "define",
+            "amend",
+            "repeal"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "target_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "regulatory_subject": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "regulatory_entity": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "defined_terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term",
+          "definition_summary"
+        ],
+        "properties": {
+          "term": {
+            "type": "string"
+          },
+          "definition_summary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "preemption_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "applies_to_charter_cities",
+        "declared_statewide_concern",
+        "allows_stricter_local_laws",
+        "allows_less_restrictive_local_laws",
+        "preemption_text"
+      ],
+      "properties": {
+        "applies_to_charter_cities": {
+          "type": "boolean"
+        },
+        "declared_statewide_concern": {
+          "type": "boolean"
+        },
+        "allows_stricter_local_laws": {
+          "type": "boolean"
+        },
+        "allows_less_restrictive_local_laws": {
+          "type": "boolean"
+        },
+        "preemption_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "local_regulation_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "thresholds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "value",
+          "unit",
+          "description"
+        ],
+        "properties": {
+          "type": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "distance",
+                  "fee",
+                  "time",
+                  "size",
+                  "quantity",
+                  "height",
+                  "percentage",
+                  "date"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "string"
+    }
+  }
+}

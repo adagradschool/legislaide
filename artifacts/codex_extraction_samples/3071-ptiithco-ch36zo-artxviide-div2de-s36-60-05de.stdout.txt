@@ -1,0 +1,178 @@
+{"section_role":"definitions","section_role_reason":"This section primarily defines zoning terms and related references, without imposing standalone operative requirements.","defined_terms":[{"term":"Accessory dwelling unit (ADU)","definition_summary":"An attached, detached, or interior residential unit on the same lot as a proposed or existing primary residence that provides complete independent living facilities, including permanent living, sleeping, eating, cooking, and sanitation provisions; also includes certain efficiency units and manufactured homes defined by state law."},{"term":"Accessory retail uses","definition_summary":"Incidental retail sales within a health-care, hotel, office, or industrial complex intended to serve employees or customers and not visible from public streets, including pharmacies, gift shops, convenience stores, and food service establishments."},{"term":"Accessory structure, open","definition_summary":"An accessory structure without building walls or effective enclosure, which may have a roof, such as a trellis or arbor."},{"term":"Accessory use or structure","definition_summary":"A use or structure subordinate to the principal use of a building on the same lot and customarily incidental to the principal building, including disaster storage containers when they conform to the city disaster container guidelines."},{"term":"Adult entertainment establishment","definition_summary":"A facility primarily intended for adult entertainment involving sexual matters, including specified adult-oriented businesses, and also including businesses where adult videos or films exceed 20 percent of titles offered or 20 percent of display area, whichever is greater."},{"term":"Agent of owner","definition_summary":"A person who can show written authority to act for the property owner."},{"term":"Agriculture","definition_summary":"The principal use of land for farming-related activities and necessary incidental accessory uses for storing produce, excluding commercial feeding of garbage or offal to swine or other animals."},{"term":"Alley or lane","definition_summary":"A public or private way not more than 30 feet wide that provides only secondary access to abutting property."},{"term":"Animal service establishment","definition_summary":"A commercial business providing animal services or care, including pet day care, pet hotels, kennels, veterinary clinics, animal hospitals, and pet grooming, excluding retail pet stores and exempting certain private kennels under Chapter 5 of the City Code."},{"term":"Antennas, communications facilities","definition_summary":"Public, commercial, and private wireless communication transmission, broadcast, repeater, and receiving facilities, including antennas, towers, commercial satellite dishes, and equipment buildings, but excluding home receiving antennas and fully hard-wired transmission facilities."},{"term":"Apartment","definition_summary":"A dwelling unit in a multi-family building."},{"term":"Auto, mobile home, vehicle and parts sales","definition_summary":"Retail establishments selling or renting new or used vehicles, mobile homes, trailers, and related items, including new automobile parts and dealership-related repair shops on the same site, while excluding used-parts-only businesses and separately defined service stations."},{"term":"Automatic teller machine (ATM)","definition_summary":"A machine used by bank and financial service patrons to conduct transactions such as deposits, withdrawals, and fund transfers without contact with institution personnel."},{"term":"Automobile repair, major","definition_summary":"Vehicle repair, servicing, or maintenance beyond minor repair, including work on major components, heavier vehicles, body or frame components, collision work, upholstery or painting, and operations involving open flame or welding."},{"term":"Automobile repair, minor","definition_summary":"General servicing and maintenance of passenger cars and trucks not exceeding one and one-half ton capacity, including specified external engine, brake, clutch, muffler, tire, battery, electrical, fluid, and adjustment work, but excluding activities classified as major repair."},{"term":"Automobile wrecking","definition_summary":"The dismantling or disassembling of motor vehicles or trailers, or the storage, sale, or dumping of dismantled, obsolete, or wrecked vehicles or their parts."}],"regulatory_actions":[],"topics":["zoning_definitions","accessory_uses","residential_units","adult_entertainment","animal_services","vehicle_sales_and_repair"],"cross_references":[{"target_raw":"Section 17958.1 of the Health and Safety Code","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"17958.1","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"definitional","context":"Used to incorporate the state-law definition of an efficiency unit into the ADU definition."},{"target_raw":"Section 18007 of the Health and Safety Code","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"18007","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"definitional","context":"Used to incorporate the state-law definition of a manufactured home into the ADU definition."},{"target_raw":"City of Mountain View Disaster Container Guidelines","target_canonical":{"kind":"external","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"external"},"target_node_ids":[],"relationship":"conditional","context":"Accessory use or structure includes disaster storage containers only when they conform to these guidelines."},{"target_raw":"Sec. 26.52","target_canonical":{"kind":"section","chapter":"26","article":null,"division":null,"section":"26.52","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"The adult entertainment establishment definition incorporates definitions contained in this section."},{"target_raw":"Chapter 5 of the City Code","target_canonical":{"kind":"container","chapter":"5","article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"exemptive","context":"Private animal kennels are excluded from the animal service establishment definition when exempt under this chapter."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 18.13","section_ref":"§ 1","date":"12/10/13"},{"ordinance":"Ord. No. 3.17","section_ref":"§ 6","date":"4/25/17"},{"ordinance":"Ord. No. 20.19","section_ref":"§ 12","date":"12/10/19"},{"ordinance":"Ord. No. 11.20","section_ref":"§ 19","date":"11/10/20"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03b2-aa73-7bc0-8546-99ec68b696d1
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE XVII. — DEFINITIONS > DIVISION 2. — DEFINITIONS
+
+Section ID: PTIITHCO_CH36ZO_ARTXVIIDE_DIV2DE_S36.60.05DE
+Section title: SEC. 36.60.05.
+Section subtitle: Definitions
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.60.05.
+
+## Definitions
+
+Accessory dwelling unit (ADU). An attached, detached, multi-family interior or single-family interior residential
+dwelling unit that provides complete, independent living facilities for one (1) or
+more persons and is located on a lot with a proposed or existing primary residence.
+It shall include permanent provisions for living, sleeping, eating, cooking and sanitation
+on the same parcel as the existing or proposed single-family dwelling or existing
+multi-family dwelling. "Accessory structures" are separately defined in this chapter.
+An accessory dwelling unit also includes the following:
+
+a.
+
+An efficiency unit, as defined in Section 17958.1 of the Health and Safety Code.
+
+b.
+
+A manufactured home, as defined in Section 18007 of the Health and Safety Code.
+
+Accessory retail uses. The retail sales of various products (including food) in a store or similar facility
+that is located within and an incidental part of a health-care, hotel, office or industrial
+complex for the purpose of serving employees or customers and is not visible from
+public streets. These uses include pharmacies, gift shops and food service establishments
+within hospitals; convenience stores; and food-service establishments within hotel,
+office and industrial complexes.
+
+Accessory structure, open. An accessory structure with no building walls or features that effectively enclose
+space that may contain a roof, such as trellises or arbors.
+
+Accessory use or structure. A use or structure subordinate to the principal use of a building on the same lot
+and serving a purpose customarily incidental to the use of the principal building,
+including disaster storage containers when in conformance with the City of Mountain
+View Disaster Container Guidelines.
+
+Adult entertainment establishment. Any facility or place of business primarily intended for the conduct, operation or
+transaction of activities intended for adult entertainment involving sexual matters,
+such as, but not limited to, any adult bookstore, adult motion picture theater, adult
+cabaret or adult theater or any business at which videos of adult movies or films
+are sold or rented constitute over twenty (20) percent of the titles offered or over
+twenty (20) percent of actual display area of the store whichever is greater, regardless
+of whether any other use is also conducted on the premises. For the purposes of this
+chapter, the definitions of "adult entertainment enterprise," "adult bookstore," "adult
+motion picture theater," "adult cabaret" and "adult theater" contained in Sec. 26.52 shall govern.
+
+Agent of owner. Any person who can show written authority that he/she is acting for the property
+owner.
+
+Agriculture. The principal use of the land for farming, pasturage, horticulture, floriculture,
+viticulture, apiaries and animal husbandry, and the necessary accessory uses for storing
+produce; provided, however, that the operation of any such accessory use shall be
+incidental to that of normal agricultural activities and, provided further, that the
+above uses shall not include the commercial feeding of garbage or offal to swine or
+other animals.
+
+Alley or lane. A public or private way not more than thirty (30) feet wide affording only secondary
+means of access to abutting property.
+
+Animal service establishment. Any commercial business providing services and care to animals, including, but not
+limited to, pet day care, pet hotel, kennel, veterinary clinic, animal hospital, and
+pet grooming. Does not include retail pet stores (see "retail stores, general merchandise")
+and exempts private animal kennels in accordance with Chapter 5 of the City Code.
+
+Antennas, communications facilities. Public, commercial and private electromagnetic and photoelectrical transmission,
+broadcast, repeater and receiving stations for radio, television, telegraph, telephone,
+cellular telephone and data network communications, including commercial earth stations
+for satellite-based communications. Includes antennas, towers, commercial satellite
+dish antennas and equipment buildings. Does not include:
+
+a.
+
+Home television and radio receiving antennas, including noncommercial satellite dish
+antennas for home use, which are included under "residential accessory uses."
+
+b.
+
+Telephone, telegraph and cable television transmission facilities utilizing hard-wired
+or direct cable connections with no wireless component(s), which are included under
+"pipelines and utility lines."
+
+Apartment. A dwelling unit in a multi-family building.
+
+Auto, mobile home, vehicle and parts sales. Retail establishments selling and/or renting new and used automobiles, boats, vans,
+campers, trucks, mobile homes, recreational and utility trailers, motorized farm equipment,
+motorcycles, golf carts, snowmobile and jet skis (except bicycles and mopeds, which
+are included under "retail stores, general merchandise"). Also includes stores selling
+new automobile parts, tires and accessories (does not include tire recapping establishments,
+which are found under "repair and maintenance—vehicle"), as well as businesses dealing
+in used automobiles exclusively. May include an open lot for display of vehicles only.
+Does not include businesses dealing exclusively in used parts, which are included
+under "recycling—scrap and dismantling yards." Includes repair shops only when part
+of a dealership selling new vehicles on the same site. Does not include "service stations,"
+which are separately defined.
+
+Automatic teller machine (ATM). A machine used by bank and financial service patrons for conducting transactions,
+including deposits, withdrawals and fund transfers, without contact with financial
+institution personnel. The machines may be located at or within banks, or in other
+locations, in compliance with this chapter.
+
+Automobile repair, major. All repair and servicing or maintenance work not provided for under "automotive repair,
+minor," including, but not limited to, general repair, rebuilding or reconditioning
+of: (a) major vehicle components, such as engines, transmissions and differentials;
+(b) nonpassenger vehicles, motor homes or trailers and trucks exceeding one and one-half
+(1½) ton capacity; or (c) body frame or fender components, including collision services,
+upholstery or painting or operations, including an open flame or welding.
+
+Automobile repair, minor. The general servicing and maintenance of passenger cars and trucks not exceeding
+one and one-half (1½) ton capacity. Such servicing may include, but is not limited
+to: (a) engine computer diagnosis and the repair or replacement of parts and gaskets
+external to the basic block, such as intake and exhaust manifolds, carburetors and
+water pumps; (b) the repair or replacement of worn or defective brake parts, clutch
+parts, mufflers, exhaust system parts, wheel bearings, shock absorbers, tires, batteries,
+spark plugs, air conditioning, electrical system and other accessible minor parts;
+and (c) maintenance work such as the changing or supplementing of vehicle fluids and
+the adjustment of mechanical components while on the vehicle. "Automotive repair,
+minor" shall not include any of the activities listed as "automotive repair, major."
+
+Automobile wrecking. The dismantling or disassembling of motor vehicles or trailers; or the storage, sale
+or dumping of dismantled, partially dismantled, obsolete or wrecked vehicles, or their
+parts.
+
+(Ord. No. 18.13, § 1, 12/10/13; Ord. No. 3.17, § 6, 4/25/17; Ord. No. 20.19, § 12, 12/10/19; Ord. No. 11.20, § 19, 11/10/20.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"definitions","section_role_reason":"This section primarily defines zoning terms and related references, without imposing standalone operative requirements.","defined_terms":[{"term":"Accessory dwelling unit (ADU)","definition_summary":"An attached, detached, or interior residential unit on the same lot as a proposed or existing primary residence that provides complete independent living facilities, including permanent living, sleeping, eating, cooking, and sanitation provisions; also includes certain efficiency units and manufactured homes defined by state law."},{"term":"Accessory retail uses","definition_summary":"Incidental retail sales within a health-care, hotel, office, or industrial complex intended to serve employees or customers and not visible from public streets, including pharmacies, gift shops, convenience stores, and food service establishments."},{"term":"Accessory structure, open","definition_summary":"An accessory structure without building walls or effective enclosure, which may have a roof, such as a trellis or arbor."},{"term":"Accessory use or structure","definition_summary":"A use or structure subordinate to the principal use of a building on the same lot and customarily incidental to the principal building, including disaster storage containers when they conform to the city disaster container guidelines."},{"term":"Adult entertainment establishment","definition_summary":"A facility primarily intended for adult entertainment involving sexual matters, including specified adult-oriented businesses, and also including businesses where adult videos or films exceed 20 percent of titles offered or 20 percent of display area, whichever is greater."},{"term":"Agent of owner","definition_summary":"A person who can show written authority to act for the property owner."},{"term":"Agriculture","definition_summary":"The principal use of land for farming-related activities and necessary incidental accessory uses for storing produce, excluding commercial feeding of garbage or offal to swine or other animals."},{"term":"Alley or lane","definition_summary":"A public or private way not more than 30 feet wide that provides only secondary access to abutting property."},{"term":"Animal service establishment","definition_summary":"A commercial business providing animal services or care, including pet day care, pet hotels, kennels, veterinary clinics, animal hospitals, and pet grooming, excluding retail pet stores and exempting certain private kennels under Chapter 5 of the City Code."},{"term":"Antennas, communications facilities","definition_summary":"Public, commercial, and private wireless communication transmission, broadcast, repeater, and receiving facilities, including antennas, towers, commercial satellite dishes, and equipment buildings, but excluding home receiving antennas and fully hard-wired transmission facilities."},{"term":"Apartment","definition_summary":"A dwelling unit in a multi-family building."},{"term":"Auto, mobile home, vehicle and parts sales","definition_summary":"Retail establishments selling or renting new or used vehicles, mobile homes, trailers, and related items, including new automobile parts and dealership-related repair shops on the same site, while excluding used-parts-only businesses and separately defined service stations."},{"term":"Automatic teller machine (ATM)","definition_summary":"A machine used by bank and financial service patrons to conduct transactions such as deposits, withdrawals, and fund transfers without contact with institution personnel."},{"term":"Automobile repair, major","definition_summary":"Vehicle repair, servicing, or maintenance beyond minor repair, including work on major components, heavier vehicles, body or frame components, collision work, upholstery or painting, and operations involving open flame or welding."},{"term":"Automobile repair, minor","definition_summary":"General servicing and maintenance of passenger cars and trucks not exceeding one and one-half ton capacity, including specified external engine, brake, clutch, muffler, tire, battery, electrical, fluid, and adjustment work, but excluding activities classified as major repair."},{"term":"Automobile wrecking","definition_summary":"The dismantling or disassembling of motor vehicles or trailers, or the storage, sale, or dumping of dismantled, obsolete, or wrecked vehicles or their parts."}],"regulatory_actions":[],"topics":["zoning_definitions","accessory_uses","residential_units","adult_entertainment","animal_services","vehicle_sales_and_repair"],"cross_references":[{"target_raw":"Section 17958.1 of the Health and Safety Code","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"17958.1","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"definitional","context":"Used to incorporate the state-law definition of an efficiency unit into the ADU definition."},{"target_raw":"Section 18007 of the Health and Safety Code","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"18007","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"definitional","context":"Used to incorporate the state-law definition of a manufactured home into the ADU definition."},{"target_raw":"City of Mountain View Disaster Container Guidelines","target_canonical":{"kind":"external","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"external"},"target_node_ids":[],"relationship":"conditional","context":"Accessory use or structure includes disaster storage containers only when they conform to these guidelines."},{"target_raw":"Sec. 26.52","target_canonical":{"kind":"section","chapter":"26","article":null,"division":null,"section":"26.52","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"The adult entertainment establishment definition incorporates definitions contained in this section."},{"target_raw":"Chapter 5 of the City Code","target_canonical":{"kind":"container","chapter":"5","article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"exemptive","context":"Private animal kennels are excluded from the animal service establishment definition when exempt under this chapter."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 18.13","section_ref":"§ 1","date":"12/10/13"},{"ordinance":"Ord. No. 3.17","section_ref":"§ 6","date":"4/25/17"},{"ordinance":"Ord. No. 20.19","section_ref":"§ 12","date":"12/10/19"},{"ordinance":"Ord. No. 11.20","section_ref":"§ 19","date":"11/10/20"}]}
+tokens used
+15,923

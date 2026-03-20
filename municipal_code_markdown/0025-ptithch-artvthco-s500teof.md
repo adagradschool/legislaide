@@ -1,0 +1,28 @@
+---
+row: 25
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTITHCH_ARTVTHCO_S500TEOF"
+node_id: "PTITHCH_ARTVTHCO_S500TEOF"
+title: "Section 500."
+subtitle: "Term of office."
+node_type: "section"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# Section 500.
+
+## Term of office.
+
+Except as otherwise provided in this section, the members of the council shall hold
+office for a term of four (4) years from and after the first meeting in January following
+their election and continuing until their respective successors qualify.
+
+Ties among candidates for any office shall be settled by the drawing of lots.
+
+No person shall be eligible to serve as a member of the city council for more than
+two successive four-year elective terms. Any person appointed or elected to the city
+council to fill an unexpired term of not more than two years in length shall, however,
+be eligible to serve two successive four-year elective terms upon the expiration of
+the unexpired term for which that person was appointed or elected.
+
+(As amended March 4, 1975; June 3, 1980; November 2, 1993.)

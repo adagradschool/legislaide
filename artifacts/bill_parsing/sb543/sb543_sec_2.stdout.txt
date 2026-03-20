@@ -1,0 +1,74 @@
+{"provision_type":"definition","action_type":"define","target_code":"Government Code Section 66313","regulatory_subject":"definitions for accessory dwelling units, junior accessory dwelling units, and related terms","regulatory_entity":null,"defined_terms":[{"term":"Accessory dwelling unit","definition_summary":"An attached or detached residential dwelling unit on a lot with a proposed or existing primary residence that provides complete independent living facilities, including permanent provisions for living, sleeping, eating, cooking, and sanitation; includes an efficiency unit and a manufactured home as defined elsewhere."},{"term":"Accessory structure","definition_summary":"A structure that is accessory and incidental to a dwelling on the same lot."},{"term":"Efficiency unit","definition_summary":"Has the same meaning as in Section 17958.1 of the Health and Safety Code."},{"term":"Junior accessory dwelling unit","definition_summary":"A unit entirely within a single-family residence, with no more than 500 square feet of interior livable space, that may have separate sanitation facilities or share sanitation facilities with the existing structure."},{"term":"Livable space","definition_summary":"Space in a dwelling intended for human habitation, including living, sleeping, eating, cooking, or sanitation."},{"term":"Living area","definition_summary":"The interior habitable area of a dwelling unit, including basements and attics, but excluding a garage or any accessory structure."},{"term":"Local agency","definition_summary":"A city, county, or city and county, whether general law or chartered."},{"term":"Nonconforming zoning condition","definition_summary":"A physical improvement on a property that does not conform to current zoning standards."},{"term":"Objective standards","definition_summary":"Standards involving no personal or subjective judgment by a public official and uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable to the applicant or proponent and the public official before submittal."},{"term":"Passageway","definition_summary":"A pathway unobstructed and clear to the sky that extends from a street to one entrance of the accessory dwelling unit."},{"term":"Permitting agency","definition_summary":"Any entity involved in review of a permit for an accessory dwelling unit or junior accessory dwelling unit for which there is no substitute, including applicable planning departments, building departments, utilities, and special districts."},{"term":"Proposed dwelling","definition_summary":"A dwelling that is the subject of a permit application and meets permitting requirements."},{"term":"Public transit","definition_summary":"A location such as a bus stop or train station where the public may access fixed-route transportation available to the public for set fares."},{"term":"Tandem parking","definition_summary":"Parking arrangement in which two or more automobiles are parked on a driveway or other location on a lot, lined up behind one another."}],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":null},"local_regulation_references":["“Local agency” means a city, county, or city and county, whether general law or chartered.","“Permitting agency” means any entity that is involved in the review of a permit for an accessory dwelling unit or junior accessory dwelling unit and for which there is no substitute, including, but not limited to, applicable planning departments, building departments, utilities, and special districts.","“Objective standards” means standards that involve no personal or subjective judgment by a public official"],"thresholds":[{"type":"size","value":500,"unit":"square feet","description":"Maximum interior livable space for a junior accessory dwelling unit"}],"summary":"This section amends Government Code Section 66313 to define accessory dwelling unit, junior accessory dwelling unit, and related terms used in the chapter."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0423-416d-7960-ad95-985b450a9659
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 2.
+Chunk id: SB543_sec_2
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 2.
+Section 66313 of the Government Code is amended to read:
+66313.
+For purposes of this chapter:
+(a) “Accessory dwelling unit” means an attached or a detached residential dwelling unit that provides complete independent living facilities for one or more persons and is located on a lot with a proposed or existing primary residence. It shall include permanent provisions for living, sleeping, eating, cooking, and sanitation on the same parcel as the single-family or multifamily dwelling is or will be situated. An accessory dwelling unit also includes the following:
+(1) An efficiency unit.
+(2) A manufactured home, as defined in Section 18007 of the Health
+and Safety Code.
+(b) “Accessory structure” means a structure that is accessory and incidental to a dwelling located on the same lot.
+(c) “Efficiency unit” has the same meaning as defined in Section 17958.1 of the Health and Safety Code.
+(d) “Junior accessory dwelling unit” means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence. A junior accessory dwelling unit may include separate sanitation facilities, or may share sanitation facilities with the existing structure.
+(e) “Livable space” means a space in a dwelling intended for human habitation, including living, sleeping, eating,
+cooking, or sanitation.
+(f) “Living area” means the interior habitable area of a dwelling unit, including basements and attics, but does not include a garage or any accessory structure.
+(g) “Local agency” means a city, county, or city and county, whether general law or chartered.
+(h) “Nonconforming zoning condition” means a physical improvement on a property that does not conform to current zoning standards.
+(i) “Objective standards” means standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development
+applicant or proponent and the public official prior to submittal.
+(j) “Passageway” means a pathway that is unobstructed clear to the sky and extends from a street to one entrance of the accessory dwelling unit.
+(k) “Permitting agency” means any entity that is involved in the review of a permit for an accessory dwelling unit or junior accessory dwelling unit and for which there is no substitute, including, but not limited to, applicable planning departments, building departments, utilities, and special districts.
+(l) “Proposed dwelling” means a dwelling that is the subject of a permit application and that meets the requirements for permitting.
+(m) “Public
+transit” means a location, including, but not limited to, a bus stop or train station, where the public may access buses, trains, subways, and other forms of transportation that charge set fares, run on fixed routes, and are available to the public.
+(n) “Tandem parking” means that two or more automobiles are parked on a driveway or in any other location on a lot, lined up behind one another.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"definition","action_type":"define","target_code":"Government Code Section 66313","regulatory_subject":"definitions for accessory dwelling units, junior accessory dwelling units, and related terms","regulatory_entity":null,"defined_terms":[{"term":"Accessory dwelling unit","definition_summary":"An attached or detached residential dwelling unit on a lot with a proposed or existing primary residence that provides complete independent living facilities, including permanent provisions for living, sleeping, eating, cooking, and sanitation; includes an efficiency unit and a manufactured home as defined elsewhere."},{"term":"Accessory structure","definition_summary":"A structure that is accessory and incidental to a dwelling on the same lot."},{"term":"Efficiency unit","definition_summary":"Has the same meaning as in Section 17958.1 of the Health and Safety Code."},{"term":"Junior accessory dwelling unit","definition_summary":"A unit entirely within a single-family residence, with no more than 500 square feet of interior livable space, that may have separate sanitation facilities or share sanitation facilities with the existing structure."},{"term":"Livable space","definition_summary":"Space in a dwelling intended for human habitation, including living, sleeping, eating, cooking, or sanitation."},{"term":"Living area","definition_summary":"The interior habitable area of a dwelling unit, including basements and attics, but excluding a garage or any accessory structure."},{"term":"Local agency","definition_summary":"A city, county, or city and county, whether general law or chartered."},{"term":"Nonconforming zoning condition","definition_summary":"A physical improvement on a property that does not conform to current zoning standards."},{"term":"Objective standards","definition_summary":"Standards involving no personal or subjective judgment by a public official and uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable to the applicant or proponent and the public official before submittal."},{"term":"Passageway","definition_summary":"A pathway unobstructed and clear to the sky that extends from a street to one entrance of the accessory dwelling unit."},{"term":"Permitting agency","definition_summary":"Any entity involved in review of a permit for an accessory dwelling unit or junior accessory dwelling unit for which there is no substitute, including applicable planning departments, building departments, utilities, and special districts."},{"term":"Proposed dwelling","definition_summary":"A dwelling that is the subject of a permit application and meets permitting requirements."},{"term":"Public transit","definition_summary":"A location such as a bus stop or train station where the public may access fixed-route transportation available to the public for set fares."},{"term":"Tandem parking","definition_summary":"Parking arrangement in which two or more automobiles are parked on a driveway or other location on a lot, lined up behind one another."}],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":null},"local_regulation_references":["“Local agency” means a city, county, or city and county, whether general law or chartered.","“Permitting agency” means any entity that is involved in the review of a permit for an accessory dwelling unit or junior accessory dwelling unit and for which there is no substitute, including, but not limited to, applicable planning departments, building departments, utilities, and special districts.","“Objective standards” means standards that involve no personal or subjective judgment by a public official"],"thresholds":[{"type":"size","value":500,"unit":"square feet","description":"Maximum interior livable space for a junior accessory dwelling unit"}],"summary":"This section amends Government Code Section 66313 to define accessory dwelling unit, junior accessory dwelling unit, and related terms used in the chapter."}
+tokens used
+12,687

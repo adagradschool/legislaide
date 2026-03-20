@@ -1,0 +1,257 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "defined_terms",
+    "regulatory_actions",
+    "topics",
+    "cross_references",
+    "savings_clause",
+    "ordinance_history"
+  ],
+  "properties": {
+    "defined_terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term",
+          "definition_summary"
+        ],
+        "properties": {
+          "term": {
+            "type": "string"
+          },
+          "definition_summary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "regulatory_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action_type",
+          "subject",
+          "entity",
+          "conditions",
+          "threshold"
+        ],
+        "properties": {
+          "action_type": {
+            "type": "string",
+            "enum": [
+              "mandate",
+              "prohibit",
+              "permit",
+              "tax",
+              "exempt",
+              "define",
+              "procedural"
+            ]
+          },
+          "subject": {
+            "type": "string"
+          },
+          "entity": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "string"
+          },
+          "threshold": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "value",
+              "unit"
+            ],
+            "properties": {
+              "type": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "distance",
+                      "fee",
+                      "time",
+                      "size",
+                      "quantity",
+                      "height"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "unit": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "firearm_regulation",
+          "vehicle_use",
+          "public_safety",
+          "zoning_residential",
+          "building_permits",
+          "adu_construction",
+          "parking_requirements",
+          "business_licensing",
+          "taxation",
+          "fees_and_charges",
+          "housing_policy",
+          "rent_regulation",
+          "neighborhood_preservation",
+          "streets_sidewalks",
+          "flood_management",
+          "environmental_protection",
+          "historic_preservation",
+          "sign_regulation",
+          "subdivision",
+          "food_service",
+          "animal_control",
+          "fire_prevention",
+          "hazardous_materials",
+          "utilities",
+          "parks_recreation",
+          "code_enforcement",
+          "elections",
+          "city_administration"
+        ]
+      }
+    },
+    "cross_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "target_normalized",
+          "relationship",
+          "context"
+        ],
+        "properties": {
+          "target": {
+            "type": "string"
+          },
+          "target_normalized": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "relationship": {
+            "type": "string",
+            "enum": [
+              "definitional",
+              "procedural",
+              "conditional",
+              "exemptive"
+            ]
+          },
+          "context": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "savings_clause": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "present",
+        "text",
+        "scope"
+      ],
+      "properties": {
+        "present": {
+          "type": "boolean"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "state",
+                "federal",
+                "both"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "ordinance_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ordinance",
+          "section_ref",
+          "date"
+        ],
+        "properties": {
+          "ordinance": {
+            "type": "string"
+          },
+          "section_ref": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

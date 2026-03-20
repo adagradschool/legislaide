@@ -1,0 +1,157 @@
+{"section_role":"operative","section_role_reason":"This section imposes detailed siting, dimensional, parking, access, and design standards for single-family accessory dwelling units.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"allowance of an accessory dwelling unit on a single-family residential site","entity":"property owner or applicant","conditions":"applies to single-family residential sites, except as provided in subsection 36.12.95 b.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"application of underlying zoning district requirements","entity":"single-family accessory dwelling unit development","conditions":"all requirements of the underlying zoning district apply unless they conflict with this Section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"minimum lot area","entity":"single-family accessory dwelling unit development","conditions":"no minimum lot area is required","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"gross floor area of a single-family accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"for a unit with one bedroom or fewer","threshold":{"type":"size","value":850,"unit":"square_feet"}},{"action_type":"prohibit","subject":"gross floor area of a single-family accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"for a unit with two bedrooms or more","threshold":{"type":"size","value":1000,"unit":"square_feet"}},{"action_type":"prohibit","subject":"gross floor area of an attached accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"attached units may not exceed 50 percent of the gross floor area of the existing primary unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"front setback","entity":"single-family accessory dwelling unit development","conditions":"front setback must be consistent with requirements of the underlying zone","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"side setback","entity":"single-family accessory dwelling unit development","conditions":"minimum side setback requirement","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"mandate","subject":"rear setback","entity":"single-family accessory dwelling unit development","conditions":"minimum rear setback requirement","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"prohibit","subject":"height of an attached or detached accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"for a 1- or 2-story structure, including a basement level","threshold":{"type":"height","value":28,"unit":"feet"}},{"action_type":"prohibit","subject":"height of an accessory dwelling unit above an accessory structure","entity":"single-family accessory dwelling unit applicant","conditions":"for a 2-story structure when the accessory dwelling unit is proposed on the second story of an accessory structure","threshold":{"type":"height","value":28,"unit":"feet"}},{"action_type":"exempt","subject":"required parking spaces","entity":"single-family accessory dwelling unit development","conditions":"no parking is required for a unit with no bedrooms","threshold":{"type":"quantity","value":0,"unit":"spaces"}},{"action_type":"mandate","subject":"required parking spaces","entity":"single-family accessory dwelling unit development","conditions":"for a unit with one or more bedrooms, one covered or uncovered space is required and may be provided in a garage, carport, or as tandem parking in a driveway unless the unit meets the provisions of Section 36.12.95","threshold":{"type":"quantity","value":1,"unit":"space"}},{"action_type":"exempt","subject":"required parking spaces","entity":"single-family accessory dwelling unit development","conditions":"no parking is required if the accessory dwelling unit meets the provisions of Section 36.12.95","threshold":{"type":"quantity","value":0,"unit":"spaces"}},{"action_type":"mandate","subject":"entrance configuration","entity":"single-family accessory dwelling unit development","conditions":"must have a separate entrance from the primary dwelling unit provided as a side-hinged door per Section R311 of the California Residential Code","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"internal access between the accessory dwelling unit and the primary dwelling unit","entity":"single-family accessory dwelling unit development","conditions":"internal access is allowed in addition to the required separate entrance","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"staircase setbacks","entity":"single-family accessory dwelling unit development","conditions":"staircases must comply with accessory dwelling unit minimum setbacks","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"stair encroachments into setbacks","entity":"single-family accessory dwelling unit development","conditions":"applies to staircases serving the accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"define","subject":"gross floor area calculation","entity":"enclosed staircases","conditions":"enclosed staircases are counted toward the gross floor area of an accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"covered, unenclosed porch at the entrance of an accessory dwelling unit","entity":"single-family accessory dwelling unit development","conditions":"permitted in accordance with building and fire code requirements","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"gross floor area calculation for a covered, unenclosed porch","entity":"single-family accessory dwelling unit development","conditions":"up to 15 square feet does not count toward the gross floor area of the unit","threshold":{"type":"size","value":15,"unit":"square_feet"}},{"action_type":"mandate","subject":"uncovered deck compliance","entity":"single-family accessory dwelling unit development","conditions":"an uncovered deck must comply with subsection 36.14.95 a.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"second-story balcony on an attached unit","entity":"single-family accessory dwelling unit development","conditions":"permitted if compliant with Section 36.10.25 for balconies on the primary dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"second-story balcony on a detached unit","entity":"single-family accessory dwelling unit development","conditions":"permitted on the front of the unit facing the primary home or street, the side facing the interior yard, or on a corner lot the street side yard facing the street; a balcony may face the rear property line only if compliant with Section 36.10.25 for balconies on the primary dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"total square footage of all balconies on a detached unit","entity":"single-family accessory dwelling unit development","conditions":"applies to detached-unit balconies","threshold":{"type":"size","value":75,"unit":"square_feet"}},{"action_type":"mandate","subject":"detached-unit balcony setbacks","entity":"single-family accessory dwelling unit development","conditions":"balconies must be at least 10 feet from the rear property line, 7 feet from any side property line, and 4 feet from the street side property line","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"roof deck","entity":"single-family accessory dwelling unit development","conditions":"applies to the accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"other accessory structures","entity":"single-family accessory dwelling unit development","conditions":"all other accessory structures must comply with Section 36.12.50","threshold":{"type":null,"value":null,"unit":null}}],"topics":["single_family_adu","development_standards","floor_area_limits","setbacks_and_height","parking_and_access","balconies_and_accessory_structures"],"cross_references":[{"target_raw":"subsection 36.12.95 b.","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"exemptive","context":"creates an exception to the general rule limiting accessory dwelling units to single-family residential sites subject to this section's requirements"},{"target_raw":"Section 36.12.95","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"exemptive","context":"provides circumstances in which no parking is required"},{"target_raw":"Section R311 of the California Residential Code","target_canonical":{"kind":"external","chapter":null,"article":null,"division":null,"section":"R311","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"sets the door standard for the required separate entrance"},{"target_raw":"subsection 36.14.95 a.","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.14.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"governs compliance requirements for an uncovered deck"},{"target_raw":"Section 36.10.25","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.25","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"sets balcony compliance standards for attached-unit balconies and rear-facing detached-unit balconies"},{"target_raw":"Section 36.12.50","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.50","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"applies compliance standards to other accessory structures"}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 9","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03ac-fbee-7a32-9a6f-14e1de999f0c
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.80PRAPSIMIACDWUN
+Section title: SEC. 36.12.80.
+Section subtitle: Provisions applicable to single-family accessory dwelling units.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.80.
+
+## Provisions applicable to single-family accessory dwelling units.
+
+Except as provided in subsection 36.12.95 b., an accessory dwelling unit is only allowed on a single-family residential site
+subject to the following requirements. All requirements of the underlying zoning district
+shall apply unless they are in conflict with this Section.
+
+SINGLE-FAMILY ACCESSORY DWELLING UNIT REQUIREMENTS
+
+Minimum lot area
+
+No minimum.
+
+Gross floor area
+
+Maximum: Eight hundred fifty (850) square feet for one (1) bedroom or fewer, and one
+thousand (1,000) square feet for two (2) bedrooms or more. Attached units shall not
+exceed fifty (50) percent of gross floor area of the existing primary unit.
+
+Setbacks
+
+Front
+
+Consistent with requirements of the underlying zone.
+
+Side
+
+Four (4) feet minimum.
+
+Rear
+
+Four (4) feet minimum.
+
+Height limit
+
+Attached unit ordetached unit
+
+For 1- or 2-story structure: Twenty-eight (28) feet maximum, including a basement level.
+
+Above an accessory structure
+
+For 2-story structure: Twenty-eight (28) feet maximum if the accessory dwelling unit is proposed on the
+second story of an accessory structure.
+
+Required parking spaces
+
+No bedrooms
+
+None.
+
+One (1) or morebedrooms
+
+One (1) space (covered or uncovered), which can be provided in a garage or carport
+or as tandem parking in a driveway. No parking is required if the accessory dwelling
+unit meets the provisions of Section 36.12.95.
+
+Entrances
+
+Shall have a separate entrance from the primary dwelling unit provided as a side-hinged
+door per Section R311 of the California Residential Code. Internal access to the primary
+dwelling unit is permitted in addition to the separate entrance.
+
+Stairs
+
+Setbacks. Staircases must comply with accessory dwelling unit minimum setbacks. No encroachments
+into setbacks are permitted.
+
+Enclosed Staircase. Enclosed staircases are counted toward the gross floor area of an accessory dwelling
+unit.
+
+Porch, decks andbalconies and otheraccessory structures
+
+At-grade patio or deck
+
+A covered, unenclosed porch at the entrance of an accessory dwelling unit is permitted
+in accordance with building and fire code requirements, where up to fifteen (15) square
+feet does not count toward gross floor area of the unit. An uncovered deck must comply
+with subsection 36.14.95 a.
+
+Second-story balcony
+
+Attached unit. A balcony is permitted if compliant with Section 36.10.25 for balconies on the primary dwelling unit.
+
+Detached unit. A balcony is permitted on the front of the unit facing the primary home or street,
+the side of the unit facing the interior yard of the property or, for corner lots,
+on the street side yard of the unit facing the street. A balcony can face the rear
+property line only if compliant with Section 36.10.25 for balconies on the primary dwelling unit. The total square footage of all balconies
+cannot exceed seventy-five (75) square feet and must be a minimum distance of ten
+(10) feet from the rear property line, seven (7) feet from any side property line
+and four (4) feet from the street side property line.
+
+Roof deck
+
+Prohibited.
+
+Accessory structures
+
+All other accessory structures must comply with Section 36.12.50.
+
+(Ord. No. 11.20, § 9, 11/10/20; Ord. No. 01.2024, § 9, 1/23/24.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"This section imposes detailed siting, dimensional, parking, access, and design standards for single-family accessory dwelling units.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"allowance of an accessory dwelling unit on a single-family residential site","entity":"property owner or applicant","conditions":"applies to single-family residential sites, except as provided in subsection 36.12.95 b.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"application of underlying zoning district requirements","entity":"single-family accessory dwelling unit development","conditions":"all requirements of the underlying zoning district apply unless they conflict with this Section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"minimum lot area","entity":"single-family accessory dwelling unit development","conditions":"no minimum lot area is required","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"gross floor area of a single-family accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"for a unit with one bedroom or fewer","threshold":{"type":"size","value":850,"unit":"square_feet"}},{"action_type":"prohibit","subject":"gross floor area of a single-family accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"for a unit with two bedrooms or more","threshold":{"type":"size","value":1000,"unit":"square_feet"}},{"action_type":"prohibit","subject":"gross floor area of an attached accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"attached units may not exceed 50 percent of the gross floor area of the existing primary unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"front setback","entity":"single-family accessory dwelling unit development","conditions":"front setback must be consistent with requirements of the underlying zone","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"side setback","entity":"single-family accessory dwelling unit development","conditions":"minimum side setback requirement","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"mandate","subject":"rear setback","entity":"single-family accessory dwelling unit development","conditions":"minimum rear setback requirement","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"prohibit","subject":"height of an attached or detached accessory dwelling unit","entity":"single-family accessory dwelling unit applicant","conditions":"for a 1- or 2-story structure, including a basement level","threshold":{"type":"height","value":28,"unit":"feet"}},{"action_type":"prohibit","subject":"height of an accessory dwelling unit above an accessory structure","entity":"single-family accessory dwelling unit applicant","conditions":"for a 2-story structure when the accessory dwelling unit is proposed on the second story of an accessory structure","threshold":{"type":"height","value":28,"unit":"feet"}},{"action_type":"exempt","subject":"required parking spaces","entity":"single-family accessory dwelling unit development","conditions":"no parking is required for a unit with no bedrooms","threshold":{"type":"quantity","value":0,"unit":"spaces"}},{"action_type":"mandate","subject":"required parking spaces","entity":"single-family accessory dwelling unit development","conditions":"for a unit with one or more bedrooms, one covered or uncovered space is required and may be provided in a garage, carport, or as tandem parking in a driveway unless the unit meets the provisions of Section 36.12.95","threshold":{"type":"quantity","value":1,"unit":"space"}},{"action_type":"exempt","subject":"required parking spaces","entity":"single-family accessory dwelling unit development","conditions":"no parking is required if the accessory dwelling unit meets the provisions of Section 36.12.95","threshold":{"type":"quantity","value":0,"unit":"spaces"}},{"action_type":"mandate","subject":"entrance configuration","entity":"single-family accessory dwelling unit development","conditions":"must have a separate entrance from the primary dwelling unit provided as a side-hinged door per Section R311 of the California Residential Code","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"internal access between the accessory dwelling unit and the primary dwelling unit","entity":"single-family accessory dwelling unit development","conditions":"internal access is allowed in addition to the required separate entrance","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"staircase setbacks","entity":"single-family accessory dwelling unit development","conditions":"staircases must comply with accessory dwelling unit minimum setbacks","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"stair encroachments into setbacks","entity":"single-family accessory dwelling unit development","conditions":"applies to staircases serving the accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"define","subject":"gross floor area calculation","entity":"enclosed staircases","conditions":"enclosed staircases are counted toward the gross floor area of an accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"covered, unenclosed porch at the entrance of an accessory dwelling unit","entity":"single-family accessory dwelling unit development","conditions":"permitted in accordance with building and fire code requirements","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"gross floor area calculation for a covered, unenclosed porch","entity":"single-family accessory dwelling unit development","conditions":"up to 15 square feet does not count toward the gross floor area of the unit","threshold":{"type":"size","value":15,"unit":"square_feet"}},{"action_type":"mandate","subject":"uncovered deck compliance","entity":"single-family accessory dwelling unit development","conditions":"an uncovered deck must comply with subsection 36.14.95 a.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"second-story balcony on an attached unit","entity":"single-family accessory dwelling unit development","conditions":"permitted if compliant with Section 36.10.25 for balconies on the primary dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"second-story balcony on a detached unit","entity":"single-family accessory dwelling unit development","conditions":"permitted on the front of the unit facing the primary home or street, the side facing the interior yard, or on a corner lot the street side yard facing the street; a balcony may face the rear property line only if compliant with Section 36.10.25 for balconies on the primary dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"total square footage of all balconies on a detached unit","entity":"single-family accessory dwelling unit development","conditions":"applies to detached-unit balconies","threshold":{"type":"size","value":75,"unit":"square_feet"}},{"action_type":"mandate","subject":"detached-unit balcony setbacks","entity":"single-family accessory dwelling unit development","conditions":"balconies must be at least 10 feet from the rear property line, 7 feet from any side property line, and 4 feet from the street side property line","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"roof deck","entity":"single-family accessory dwelling unit development","conditions":"applies to the accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"other accessory structures","entity":"single-family accessory dwelling unit development","conditions":"all other accessory structures must comply with Section 36.12.50","threshold":{"type":null,"value":null,"unit":null}}],"topics":["single_family_adu","development_standards","floor_area_limits","setbacks_and_height","parking_and_access","balconies_and_accessory_structures"],"cross_references":[{"target_raw":"subsection 36.12.95 b.","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"exemptive","context":"creates an exception to the general rule limiting accessory dwelling units to single-family residential sites subject to this section's requirements"},{"target_raw":"Section 36.12.95","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"exemptive","context":"provides circumstances in which no parking is required"},{"target_raw":"Section R311 of the California Residential Code","target_canonical":{"kind":"external","chapter":null,"article":null,"division":null,"section":"R311","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"sets the door standard for the required separate entrance"},{"target_raw":"subsection 36.14.95 a.","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.14.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"governs compliance requirements for an uncovered deck"},{"target_raw":"Section 36.10.25","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.10.25","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"sets balcony compliance standards for attached-unit balconies and rear-facing detached-unit balconies"},{"target_raw":"Section 36.12.50","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.50","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"applies compliance standards to other accessory structures"}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 9","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+17,383

@@ -1,0 +1,427 @@
+{
+  "cluster_file": "artifacts/sb543_relevant_clusters.md",
+  "seed_sections": [
+    "municipal_code_markdown/3071-ptiithco-ch36zo-artxviide-div2de-s36-60-05de.md",
+    "municipal_code_markdown/3080-ptiithco-ch36zo-artxviide-div2de-s36-60-23de.md",
+    "municipal_code_markdown/2601-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-65acdwunjuacdwunde.md",
+    "municipal_code_markdown/0523-ptiithco-ch8bu-artiigere-div5pepracdwun-s8-18-05repr.md",
+    "municipal_code_markdown/2600-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-60acdwunjuacdwun.md",
+    "municipal_code_markdown/2606-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-90prapjuacdwun.md",
+    "municipal_code_markdown/2608-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-100saun.md",
+    "municipal_code_markdown/2609-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-105shrmre.md",
+    "municipal_code_markdown/2604-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-80prapsimiacdwun.md",
+    "municipal_code_markdown/2605-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-85prapmumiacdwun.md",
+    "municipal_code_markdown/2607-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-95ex.md",
+    "municipal_code_markdown/2523-ptiithco-ch36zo-artiiigerespprexin-div2allauspere-s36-06-50exzopere.md",
+    "municipal_code_markdown/2610-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-110conocovi.md",
+    "municipal_code_markdown/2611-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-115ut.md",
+    "municipal_code_markdown/3355-ptiithco-ch47imfeprplar-art2eawhprpldeimfe-s47-15feim.md",
+    "municipal_code_markdown/2893-ptiithco-ch36zo-artxivafhopr-div3coindehoimfepr-s36-40-75en.md"
+  ],
+  "missing_seed_paths": [],
+  "node_counts": {
+    "Container": 25,
+    "Section": 37,
+    "DefinedTerm": 27
+  },
+  "edge_counts": {
+    "CONTAINS": 57,
+    "REFERENCES": 57,
+    "DEFINES": 27,
+    "USES_TERM": 14,
+    "SIMILAR_TO": 39
+  },
+  "term_similarity": {
+    "enabled": true,
+    "model": "all-MiniLM-L6-v2",
+    "threshold": 0.5,
+    "pair_count": 39
+  },
+  "extraction_status_counts": {
+    "not_started": 19,
+    "completed": 18
+  },
+  "extraction_status": [
+    {
+      "path": "municipal_code_markdown/1910-ptiithco-ch26puam-artvadenes-s26-52de.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2523-ptiithco-ch36zo-artiiigerespprexin-div2allauspere-s36-06-50exzopere.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2608-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-100saun.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2609-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-105shrmre.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2610-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-110conocovi.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2611-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-115ut.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2600-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-60acdwunjuacdwun.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2601-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-65acdwunjuacdwunde.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2602-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-70fi.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2603-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-75manuun.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2604-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-80prapsimiacdwun.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2605-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-85prapmumiacdwun.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2606-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-90prapjuacdwun.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2607-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-95ex.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2613-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-10duuropho.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2614-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-15rete.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2615-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-20duuropde.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2616-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-25el.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2617-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-30saun.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2618-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-35manuun.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2619-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-40dest.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2620-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-45ex.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2633-ptiithco-ch36zo-artivrezo-div12seflarraex-s36-14-95arprinfrsirese.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2568-ptiithco-ch36zo-artivrezo-div3simir1zodist-s36-10-25r1zodest.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2569-ptiithco-ch36zo-artivrezo-div3simir1zodist-s36-10-30derere.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2575-ptiithco-ch36zo-artivrezo-div4ontmir2zodist-s36-10-55derere.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2581-ptiithco-ch36zo-artivrezo-div5mumir3zodist-s36-10-80derere.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2594-ptiithco-ch36zo-artivrezo-div9reacusst-s36-12-35reacusst.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2597-ptiithco-ch36zo-artivrezo-div9reacusst-s36-12-50destdestr1r2zodi.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/2893-ptiithco-ch36zo-artxivafhopr-div3coindehoimfepr-s36-40-75en.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/3070-ptiithco-ch36zo-artxviide-div2de-s36-60-03despteph.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/3071-ptiithco-ch36zo-artxviide-div2de-s36-60-05de.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/3075-ptiithco-ch36zo-artxviide-div2de-s36-60-13de.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/3080-ptiithco-ch36zo-artxviide-div2de-s36-60-23de.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/2909-ptiithco-ch36zo-artxvizoorad-div2derepr-s36-44-45derepr.md",
+      "status": "not_started"
+    },
+    {
+      "path": "municipal_code_markdown/3355-ptiithco-ch47imfeprplar-art2eawhprpldeimfe-s47-15feim.md",
+      "status": "completed"
+    },
+    {
+      "path": "municipal_code_markdown/0523-ptiithco-ch8bu-artiigere-div5pepracdwun-s8-18-05repr.md",
+      "status": "completed"
+    }
+  ],
+  "missing_extractions": [
+    "municipal_code_markdown/1910-ptiithco-ch26puam-artvadenes-s26-52de.md",
+    "municipal_code_markdown/2568-ptiithco-ch36zo-artivrezo-div3simir1zodist-s36-10-25r1zodest.md",
+    "municipal_code_markdown/2569-ptiithco-ch36zo-artivrezo-div3simir1zodist-s36-10-30derere.md",
+    "municipal_code_markdown/2575-ptiithco-ch36zo-artivrezo-div4ontmir2zodist-s36-10-55derere.md",
+    "municipal_code_markdown/2581-ptiithco-ch36zo-artivrezo-div5mumir3zodist-s36-10-80derere.md",
+    "municipal_code_markdown/2594-ptiithco-ch36zo-artivrezo-div9reacusst-s36-12-35reacusst.md",
+    "municipal_code_markdown/2597-ptiithco-ch36zo-artivrezo-div9reacusst-s36-12-50destdestr1r2zodi.md",
+    "municipal_code_markdown/2613-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-10duuropho.md",
+    "municipal_code_markdown/2614-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-15rete.md",
+    "municipal_code_markdown/2615-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-20duuropde.md",
+    "municipal_code_markdown/2616-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-25el.md",
+    "municipal_code_markdown/2617-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-30saun.md",
+    "municipal_code_markdown/2618-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-35manuun.md",
+    "municipal_code_markdown/2619-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-40dest.md",
+    "municipal_code_markdown/2620-ptiithco-ch36zo-artivrezo-div11duuropho-s36-13-45ex.md",
+    "municipal_code_markdown/2633-ptiithco-ch36zo-artivrezo-div12seflarraex-s36-14-95arprinfrsirese.md",
+    "municipal_code_markdown/2909-ptiithco-ch36zo-artxvizoorad-div2derepr-s36-44-45derepr.md",
+    "municipal_code_markdown/3070-ptiithco-ch36zo-artxviide-div2de-s36-60-03despteph.md",
+    "municipal_code_markdown/3075-ptiithco-ch36zo-artxviide-div2de-s36-60-13de.md"
+  ],
+  "unresolved_references": [
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIIIGERESPPREXIN_DIV2ALLAUSPERE_S36.06.50EXZOPERE",
+      "target_raw": "Government Code \u00a7 65850.6(b)",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "65850.6(b)",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIIIGERESPPREXIN_DIV2ALLAUSPERE_S36.06.50EXZOPERE",
+      "target_raw": "Section 36.30.11",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": "36",
+        "article": null,
+        "division": null,
+        "section": "36.30.11",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "municipal"
+      },
+      "relationship": "definitional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIIIGERESPPREXIN_DIV2ALLAUSPERE_S36.06.50EXZOPERE",
+      "target_raw": "Figure 36.06-1",
+      "target_canonical": {
+        "kind": "internal",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": null,
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "municipal"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIIIGERESPPREXIN_DIV2ALLAUSPERE_S36.06.50EXZOPERE",
+      "target_raw": "Government Code \u00a7 53091, et seq.",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "53091",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.100SAUN",
+      "target_raw": "Government Code Section 65852.26",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "65852.26",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "exemptive"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.115UT",
+      "target_raw": "subsection b. below",
+      "target_canonical": {
+        "kind": "internal",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": null,
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "municipal"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.70FI",
+      "target_raw": "Government Code \u00a7 65852.2",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "65852.2",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "procedural"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.75MANUUN",
+      "target_raw": "Government Code Section 65852.2(A)",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "65852.2(A)",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.80PRAPSIMIACDWUN",
+      "target_raw": "Section R311 of the California Residential Code",
+      "target_canonical": {
+        "kind": "external",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "R311",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTXIVAFHOPR_DIV3COINDEHOIMFEPR_S36.40.75EN",
+      "target_raw": "article",
+      "target_canonical": {
+        "kind": "internal",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": null,
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "municipal"
+      },
+      "relationship": "procedural"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTXVIIDE_DIV2DE_S36.60.05DE",
+      "target_raw": "Section 17958.1 of the Health and Safety Code",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "17958.1",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "definitional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTXVIIDE_DIV2DE_S36.60.05DE",
+      "target_raw": "Section 18007 of the Health and Safety Code",
+      "target_canonical": {
+        "kind": "section",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": "18007",
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "state"
+      },
+      "relationship": "definitional"
+    },
+    {
+      "source": "PTIITHCO_CH36ZO_ARTXVIIDE_DIV2DE_S36.60.05DE",
+      "target_raw": "City of Mountain View Disaster Container Guidelines",
+      "target_canonical": {
+        "kind": "external",
+        "chapter": null,
+        "article": null,
+        "division": null,
+        "section": null,
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "external"
+      },
+      "relationship": "conditional"
+    },
+    {
+      "source": "PTIITHCO_CH8BU_ARTIIGERE_DIV5PEPRACDWUN_S8.18.05REPR",
+      "target_raw": "Division 10 of Chapter 36 of the city code",
+      "target_canonical": {
+        "kind": "container",
+        "chapter": "36",
+        "article": null,
+        "division": "10",
+        "section": null,
+        "range_start": null,
+        "range_end": null,
+        "jurisdiction": "municipal"
+      },
+      "relationship": "definitional"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{"provision_type":"operative","action_type":"mandate","target_code":"Government Code Section 66320","regulatory_subject":"ministerial processing of accessory dwelling unit permit applications when no local ADU ordinance has been adopted","regulatory_entity":"local agency","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":null},"local_regulation_references":["When a local agency that has not adopted an ordinance governing accessory dwelling units in accordance with Section 66314","the local agency shall approve or disapprove the application ministerially without discretionary review"],"thresholds":[],"summary":"Amends Government Code Section 66320 to require a local agency without an ADU ordinance compliant with Section 66314 to ministerially approve or disapprove an ADU permit application without discretionary review."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0423-ff1a-7a31-b3a2-8ce1fce947f6
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 4.
+Chunk id: SB543_sec_4
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 4.
+Section 66320 of the Government Code is amended to read:
+66320.
+When a local agency that has not adopted an ordinance governing accessory dwelling units in accordance with Section 66314 receives an application for a permit to create or serve an accessory dwelling unit pursuant to this article, the local agency shall approve or disapprove the application ministerially without discretionary review pursuant to Section 66317.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"operative","action_type":"mandate","target_code":"Government Code Section 66320","regulatory_subject":"ministerial processing of accessory dwelling unit permit applications when no local ADU ordinance has been adopted","regulatory_entity":"local agency","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":null},"local_regulation_references":["When a local agency that has not adopted an ordinance governing accessory dwelling units in accordance with Section 66314","the local agency shall approve or disapprove the application ministerially without discretionary review"],"thresholds":[],"summary":"Amends Government Code Section 66320 to require a local agency without an ADU ordinance compliant with Section 66314 to ministerially approve or disapprove an ADU permit application without discretionary review."}
+tokens used
+11,493

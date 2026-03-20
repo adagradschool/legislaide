@@ -1,0 +1,14 @@
+---
+row: 2428
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTIITHCO_CH35WASEOTMUSE_ARTIIIPRPESESESEDI_DIV2SEAUSTDRDIPR"
+node_id: "PTIITHCO_CH35WASEOTMUSE_ARTIIIPRPESESESEDI_DIV2SEAUSTDRDIPR"
+title: "DIVISION 2."
+subtitle: "SEWER AUTHORITY AND STORM DRAIN DISCHARGE PROHIBITIONS"
+node_type: "division"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# DIVISION 2.
+
+## SEWER AUTHORITY AND STORM DRAIN DISCHARGE PROHIBITIONS

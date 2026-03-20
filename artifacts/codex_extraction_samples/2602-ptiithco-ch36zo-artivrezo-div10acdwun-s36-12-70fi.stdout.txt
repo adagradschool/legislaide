@@ -1,0 +1,72 @@
+{"section_role":"operative","section_role_reason":"This section states a required municipal finding tied to state law rather than merely defining terms or describing scope.","defined_terms":[],"regulatory_actions":[{"action_type":"procedural","subject":"required city finding on accessory dwelling units and junior accessory dwelling units","entity":"city","conditions":"as required by Government Code § 65852.2; applies where the units are located on properties zoned to allow single-family or multi-family dwelling residential uses","threshold":{"type":null,"value":null,"unit":null}}],"topics":["findings","accessory_dwelling_units","junior_accessory_dwelling_units","residential_uses","density_consistency","zoning_consistency"],"cross_references":[{"target_raw":"Government Code § 65852.2","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"65852.2","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"procedural","context":"State-law basis requiring the city to make the finding stated in this section."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 6","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03ac-0233-7b43-9a16-5986536659cd
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.70FI
+Section title: SEC. 36.12.70.
+Section subtitle: Findings.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.70.
+
+## Findings.
+
+As required by Government Code § 65852.2, the city finds that accessory dwelling units
+and junior accessory dwelling units are residential uses that are consistent with
+the allowable density, with the general plan, and zoning designation for the site,
+provided the units are located on properties zoned to allow single-family or multi-family
+dwelling residential uses.
+
+(Ord. No. 11.20, § 6, 11/10/20.)
+
+Editor's note—
+Ord. No. 01.2024, § 9, adopted Jan. 23, 2024, repealed §§ 36.12.75—36.12.115, and
+renumbered and amended §§ 36.12.80—36.12.120 as set out herein. The former §§ 36.12.75—36.12.115
+pertained to similar subject matter and derived from Ord. No. 11.20, § 7, adopted Nov. 10, 2020.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"This section states a required municipal finding tied to state law rather than merely defining terms or describing scope.","defined_terms":[],"regulatory_actions":[{"action_type":"procedural","subject":"required city finding on accessory dwelling units and junior accessory dwelling units","entity":"city","conditions":"as required by Government Code § 65852.2; applies where the units are located on properties zoned to allow single-family or multi-family dwelling residential uses","threshold":{"type":null,"value":null,"unit":null}}],"topics":["findings","accessory_dwelling_units","junior_accessory_dwelling_units","residential_uses","density_consistency","zoning_consistency"],"cross_references":[{"target_raw":"Government Code § 65852.2","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"65852.2","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"procedural","context":"State-law basis requiring the city to make the finding stated in this section."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 6","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+13,059

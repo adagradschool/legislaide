@@ -1,0 +1,63 @@
+{"provision_type":"operative","action_type":"mandate","target_code":"Government Code Section 66333.5","regulatory_subject":"state submission, review, and consequences for local accessory dwelling unit and junior accessory dwelling unit ordinances","regulatory_entity":"local agencies and the Department of Housing and Community Development","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"If a local agency fails to submit a copy of its ordinance to the department within 60 days of adoption pursuant to this section or fails to respond to the department’s findings that the local ordinance does not comply with this article within 30 days pursuant to this section, that ordinance shall be null and void. The local agency shall thereafter apply the standards established in this article for the approval of junior accessory dwelling units, unless and until the agency adopts an ordinance that complies with this article, including, but not limited to, the submittal requirements of this section."},"local_regulation_references":["A local agency shall submit a copy of the ordinance adopted pursuant to Section 66333 to the Department of Housing and Community Development within 60 days after adoption.","If the department finds that the local agency’s ordinance does not comply with this article, the department shall notify the local agency","Amend the ordinance to comply with this article.","Adopt the ordinance without changes.","that ordinance shall be null and void.","The local agency shall thereafter apply the standards established in this article for the approval of junior accessory dwelling units"],"thresholds":[{"type":"time","value":60,"unit":"days","description":"Deadline for a local agency to submit its adopted ordinance to the Department of Housing and Community Development after adoption."},{"type":"time","value":30,"unit":"days","description":"Maximum time the department must give a local agency to respond to department findings of noncompliance before taking other authorized action."},{"type":"time","value":30,"unit":"days","description":"Deadline for a local agency to respond to the department’s findings before the ordinance becomes null and void under subdivision (d)."},{"type":"date","value":null,"unit":null,"description":"The department may consider whether a local agency adopted a compliant ordinance between January 1, 2017, and January 1, 2020, before notifying the Attorney General."}],"summary":"This section requires local agencies to submit ADU/JADU ordinances to HCD, respond to noncompliance findings within specified deadlines, and renders certain noncompliant or unsubmitted local ordinances null and void."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0427-1b10-7590-a78f-3b46a8c4afff
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 10.
+Chunk id: SB543_sec_10
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 10.
+Section 66333.5 is added to the Government Code, to read:
+66333.5.
+(a) A local agency shall submit a copy of the ordinance adopted pursuant to Section 66333 to the Department of Housing and Community Development within 60 days after adoption. After adoption of an ordinance, the department may submit written findings to the local agency as to whether the ordinance complies with this article.
+(b) (1) If the department finds that the local agency’s ordinance does not comply with this article, the department shall notify the local agency and shall provide the local agency with a reasonable time, no longer than 30 days, to respond to the findings before taking any other action authorized by this article.
+(2) The local agency shall consider the findings made by the department pursuant to paragraph (1) and shall do one of the following:
+(A) Amend the ordinance to comply with this article.
+(B) Adopt the ordinance without changes. The local agency shall include findings in its resolution adopting the ordinance that explain the reasons the local agency believes that the ordinance complies with this article despite the findings of the department.
+(c) (1) If the local agency does not amend its ordinance in response to the department’s findings or does not adopt a resolution with findings explaining the reason the ordinance complies with this
+article and addressing the department’s findings, the department shall notify the local agency and may notify the Attorney General that the local agency is in violation of state law.
+(2) Before notifying the Attorney General that the local agency is in violation of state law, the department may consider whether a local agency adopted an ordinance in compliance with this article between January 1, 2017, and January 1, 2020.
+(d) If a local agency fails to submit a copy of its ordinance to the department within 60 days of adoption pursuant to this section or fails to respond to the department’s findings that the local ordinance does not comply with this article within 30 days pursuant to this section, that ordinance shall be null and void. The local agency shall thereafter apply the standards
+established in this article for the approval of junior accessory dwelling units, unless and until the agency adopts an ordinance that complies with this article, including, but not limited to, the submittal requirements of this section.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"operative","action_type":"mandate","target_code":"Government Code Section 66333.5","regulatory_subject":"state submission, review, and consequences for local accessory dwelling unit and junior accessory dwelling unit ordinances","regulatory_entity":"local agencies and the Department of Housing and Community Development","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"If a local agency fails to submit a copy of its ordinance to the department within 60 days of adoption pursuant to this section or fails to respond to the department’s findings that the local ordinance does not comply with this article within 30 days pursuant to this section, that ordinance shall be null and void. The local agency shall thereafter apply the standards established in this article for the approval of junior accessory dwelling units, unless and until the agency adopts an ordinance that complies with this article, including, but not limited to, the submittal requirements of this section."},"local_regulation_references":["A local agency shall submit a copy of the ordinance adopted pursuant to Section 66333 to the Department of Housing and Community Development within 60 days after adoption.","If the department finds that the local agency’s ordinance does not comply with this article, the department shall notify the local agency","Amend the ordinance to comply with this article.","Adopt the ordinance without changes.","that ordinance shall be null and void.","The local agency shall thereafter apply the standards established in this article for the approval of junior accessory dwelling units"],"thresholds":[{"type":"time","value":60,"unit":"days","description":"Deadline for a local agency to submit its adopted ordinance to the Department of Housing and Community Development after adoption."},{"type":"time","value":30,"unit":"days","description":"Maximum time the department must give a local agency to respond to department findings of noncompliance before taking other authorized action."},{"type":"time","value":30,"unit":"days","description":"Deadline for a local agency to respond to the department’s findings before the ordinance becomes null and void under subdivision (d)."},{"type":"date","value":null,"unit":null,"description":"The department may consider whether a local agency adopted a compliant ordinance between January 1, 2017, and January 1, 2020, before notifying the Attorney General."}],"summary":"This section requires local agencies to submit ADU/JADU ordinances to HCD, respond to noncompliance findings within specified deadlines, and renders certain noncompliant or unsubmitted local ordinances null and void."}
+tokens used
+12,957

@@ -1,0 +1,92 @@
+{"section_role":"operative","section_role_reason":"This section sets substantive limits and permissions on how many accessory and junior accessory dwelling units may be allowed on qualifying lots.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"accessory dwelling units and junior accessory dwelling units","entity":"property owners/applicants","conditions":"on a residential site, as specified in this section","threshold":{"type":"quantity","value":null,"unit":null}},{"action_type":"permit","subject":"one accessory dwelling unit and one junior accessory dwelling unit per lot","entity":"property owners/applicants","conditions":"for a lot with a proposed or existing single-family dwelling, subject to Government Code Section 65852.2(A)","threshold":{"type":"quantity","value":1,"unit":"accessory dwelling unit and 1 junior accessory dwelling unit per lot"}},{"action_type":"permit","subject":"one detached new-construction accessory dwelling unit","entity":"property owners/applicants","conditions":"for a lot with a proposed or existing single-family dwelling, if it does not exceed four-foot side-yard and rear-yard setbacks; it may be combined with a junior accessory dwelling unit","threshold":{"type":"quantity","value":1,"unit":"detached accessory dwelling unit"}},{"action_type":"permit","subject":"multiple accessory dwelling units within existing multi-family dwelling structures","entity":"property owners/applicants","conditions":"within portions of existing multi-family dwelling structures not used as livable space, including storage rooms, boiler rooms, passageways, attics, basements, or garages, if each unit complies with Chapter 8 of the city code","threshold":{"type":"quantity","value":null,"unit":null}},{"action_type":"permit","subject":"accessory dwelling units within an existing multi-family dwelling","entity":"property owners/applicants","conditions":"within an existing multi-family dwelling","threshold":{"type":"quantity","value":25,"unit":"percent of existing multi-family dwelling units, with at least 1 allowed"}},{"action_type":"prohibit","subject":"detached accessory dwelling units on a lot with an existing multi-family dwelling in excess of two units","entity":"property owners/applicants","conditions":"when the lot has an existing multi-family dwelling","threshold":{"type":"quantity","value":2,"unit":"accessory dwelling units"}},{"action_type":"mandate","subject":"detached accessory dwelling units on a lot with an existing multi-family dwelling","entity":"property owners/applicants","conditions":"must comply with the height limit in Section 36.12.85 and four-foot rear-yard and side setbacks","threshold":{"type":"height","value":null,"unit":null}}],"topics":["accessory_dwelling_units","junior_accessory_dwelling_units","maximum_unit_count","single_family_lots","multi_family_lots","setback_limits"],"cross_references":[{"target_raw":"Government Code Section 65852.2(A)","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"65852.2(A)","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"State-law provisions condition the single-family-lot allowance for one accessory dwelling unit and one junior accessory dwelling unit."},{"target_raw":"Chapter 8 of the city code","target_canonical":{"kind":"container","chapter":"8","article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Each accessory dwelling unit created within existing multi-family structures must comply with this chapter."},{"target_raw":"Section 36.12.85","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.85","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Detached accessory dwelling units on lots with existing multi-family dwellings must comply with this section's height limit."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 8","date":"11/10/20"},{"ordinance":"Ord. No. 4.22","section_ref":"§ 11","date":"4/12/22"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03ac-81f7-7750-8c36-75da16577f0a
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.75MANUUN
+Section title: SEC. 36.12.75.
+Section subtitle: Maximum number of units.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.75.
+
+## Maximum number of units.
+
+Accessory dwelling units and/or a junior accessory dwelling unit are permitted on
+a residential site as follows:
+
+a.
+
+One (1) accessory dwelling unit and one (1) junior accessory dwelling unit per lot
+with a proposed or existing single-family dwelling subject to the provisions of Government
+Code Section 65852.2(A).
+
+b.
+
+One (1) detached, new construction, accessory dwelling unit that does not exceed four
+(4) foot side- and rear-yard setbacks for a lot with a proposed or existing single-family
+dwelling. The accessory dwelling unit may be combined with a junior accessory dwelling
+unit.
+
+c.
+
+Multiple accessory dwelling units are allowed within the portions of existing multi-family
+dwelling structures that are not used as livable space, including, but not limited
+to, storage rooms, boiler rooms, passageways, attics, basements or garages, if each
+unit complies with Chapter 8 of the city code. At least one (1) accessory dwelling unit within an existing multi-family
+dwelling is allowed, and up to twenty-five (25) percent of the existing multi-family
+dwelling units are allowed.
+
+d.
+
+Not more than two (2) accessory dwelling units that are located on a lot that has
+an existing multi-family dwelling are allowed to be detached from that multi-family
+dwelling subject to a height limit in compliance with Section 36.12.85 and four (4) foot rear yard and side setbacks.
+
+(Ord. No. 11.20, § 8, 11/10/20; Ord. No. 4.22, § 11, 4/12/22; Ord. No. 01.2024, § 9, 1/23/24.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"This section sets substantive limits and permissions on how many accessory and junior accessory dwelling units may be allowed on qualifying lots.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"accessory dwelling units and junior accessory dwelling units","entity":"property owners/applicants","conditions":"on a residential site, as specified in this section","threshold":{"type":"quantity","value":null,"unit":null}},{"action_type":"permit","subject":"one accessory dwelling unit and one junior accessory dwelling unit per lot","entity":"property owners/applicants","conditions":"for a lot with a proposed or existing single-family dwelling, subject to Government Code Section 65852.2(A)","threshold":{"type":"quantity","value":1,"unit":"accessory dwelling unit and 1 junior accessory dwelling unit per lot"}},{"action_type":"permit","subject":"one detached new-construction accessory dwelling unit","entity":"property owners/applicants","conditions":"for a lot with a proposed or existing single-family dwelling, if it does not exceed four-foot side-yard and rear-yard setbacks; it may be combined with a junior accessory dwelling unit","threshold":{"type":"quantity","value":1,"unit":"detached accessory dwelling unit"}},{"action_type":"permit","subject":"multiple accessory dwelling units within existing multi-family dwelling structures","entity":"property owners/applicants","conditions":"within portions of existing multi-family dwelling structures not used as livable space, including storage rooms, boiler rooms, passageways, attics, basements, or garages, if each unit complies with Chapter 8 of the city code","threshold":{"type":"quantity","value":null,"unit":null}},{"action_type":"permit","subject":"accessory dwelling units within an existing multi-family dwelling","entity":"property owners/applicants","conditions":"within an existing multi-family dwelling","threshold":{"type":"quantity","value":25,"unit":"percent of existing multi-family dwelling units, with at least 1 allowed"}},{"action_type":"prohibit","subject":"detached accessory dwelling units on a lot with an existing multi-family dwelling in excess of two units","entity":"property owners/applicants","conditions":"when the lot has an existing multi-family dwelling","threshold":{"type":"quantity","value":2,"unit":"accessory dwelling units"}},{"action_type":"mandate","subject":"detached accessory dwelling units on a lot with an existing multi-family dwelling","entity":"property owners/applicants","conditions":"must comply with the height limit in Section 36.12.85 and four-foot rear-yard and side setbacks","threshold":{"type":"height","value":null,"unit":null}}],"topics":["accessory_dwelling_units","junior_accessory_dwelling_units","maximum_unit_count","single_family_lots","multi_family_lots","setback_limits"],"cross_references":[{"target_raw":"Government Code Section 65852.2(A)","target_canonical":{"kind":"section","chapter":null,"article":null,"division":null,"section":"65852.2(A)","range_start":null,"range_end":null,"jurisdiction":"state"},"target_node_ids":[],"relationship":"conditional","context":"State-law provisions condition the single-family-lot allowance for one accessory dwelling unit and one junior accessory dwelling unit."},{"target_raw":"Chapter 8 of the city code","target_canonical":{"kind":"container","chapter":"8","article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Each accessory dwelling unit created within existing multi-family structures must comply with this chapter."},{"target_raw":"Section 36.12.85","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.85","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Detached accessory dwelling units on lots with existing multi-family dwellings must comply with this section's height limit."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 8","date":"11/10/20"},{"ordinance":"Ord. No. 4.22","section_ref":"§ 11","date":"4/12/22"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+13,231

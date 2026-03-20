@@ -1,0 +1,24 @@
+---
+row: 23
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTITHCH_ARTIVTHELOF_S402WHELOFBEVA"
+node_id: "PTITHCH_ARTIVTHELOF_S402WHELOFBEVA"
+title: "Section 402."
+subtitle: "When an elective office becomes vacant."
+node_type: "section"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# Section 402.
+
+## When an elective office becomes vacant.
+
+An elective office becomes vacant when the incumbent dies, resigns, is removed from
+office under recall proceedings, is adjudged insane, convicted of a felony, or of
+an offense involving a violation of the incumbent's official duties, or ceases to
+be a resident of the city, or neglects to qualify within the time prescribed by the
+provisions of this Charter, or shall have been absent from the state without leave
+for more than sixty days, or fails to attend the meetings of the council for a like
+period without being excused therefrom by said body.
+
+(As amended June 3, 1980.)

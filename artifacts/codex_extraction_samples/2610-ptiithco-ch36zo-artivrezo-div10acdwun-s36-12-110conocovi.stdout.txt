@@ -1,0 +1,67 @@
+{"section_role":"operative","section_role_reason":"This section creates an exemption from correcting certain existing violations, subject to health and safety exceptions.","defined_terms":[],"regulatory_actions":[{"action_type":"exempt","subject":"correction of nonconforming zoning conditions, building code violations, or unpermitted structures","entity":"accessory dwelling unit owners or applicants","conditions":"Applies to an accessory dwelling unit unless the improvements present a threat to public health and safety affected by the construction of the accessory dwelling unit, or correction to the primary dwelling unit is necessary to protect health and safety as determined by the chief building official.","threshold":{"type":null,"value":null,"unit":null}}],"topics":["accessory_dwelling_units","nonconforming_conditions","building_code_violations","unpermitted_structures","health_and_safety","correction_exemption"],"cross_references":[],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 15","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03b1-4800-7220-91f4-8224c4eb31bd
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.110CONOCOVI
+Section title: SEC. 36.12.110.
+Section subtitle: Corrections of nonconforming conditions or violations.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.110.
+
+## Corrections of nonconforming conditions or violations.
+
+The correction of nonconforming zoning conditions, building code violations or unpermitted
+structures shall not be required of an accessory dwelling unit unless the improvements
+present a threat to public health and safety, which are affected by the construction
+of the accessory dwelling unit, or a correction is necessary to the primary dwelling
+unit to protect health and safety as determined by the chief building official.
+
+(Ord. No. 11.20, § 15, 11/10/20; Ord. No. 01.2024, § 9, 1/23/24.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"This section creates an exemption from correcting certain existing violations, subject to health and safety exceptions.","defined_terms":[],"regulatory_actions":[{"action_type":"exempt","subject":"correction of nonconforming zoning conditions, building code violations, or unpermitted structures","entity":"accessory dwelling unit owners or applicants","conditions":"Applies to an accessory dwelling unit unless the improvements present a threat to public health and safety affected by the construction of the accessory dwelling unit, or correction to the primary dwelling unit is necessary to protect health and safety as determined by the chief building official.","threshold":{"type":null,"value":null,"unit":null}}],"topics":["accessory_dwelling_units","nonconforming_conditions","building_code_violations","unpermitted_structures","health_and_safety","correction_exemption"],"cross_references":[],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 15","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+12,138

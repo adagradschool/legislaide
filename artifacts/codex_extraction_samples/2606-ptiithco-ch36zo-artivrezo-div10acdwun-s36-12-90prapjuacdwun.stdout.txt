@@ -1,0 +1,109 @@
+{"section_role":"operative","section_role_reason":"The section imposes substantive permitting conditions and procedural requirements for junior accessory dwelling units.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"junior accessory dwelling unit","entity":"property owner or applicant","conditions":"on a single-family residential site and subject to the listed requirements","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"minimum lot area","entity":"single-family residential site with a junior accessory dwelling unit","conditions":"for permitting a junior accessory dwelling unit under this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"gross floor area exceeding the maximum","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":"size","value":500,"unit":"square feet"}},{"action_type":"mandate","subject":"location of unit","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"required parking spaces","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":"quantity","value":0,"unit":"spaces"}},{"action_type":"mandate","subject":"separate entrance from the primary dwelling unit","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"interior entry between the primary dwelling unit and junior accessory dwelling unit","entity":"property owner or applicant","conditions":"in addition to the required separate entrance","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"interior entry between the primary dwelling unit and junior accessory dwelling unit","entity":"junior accessory dwelling unit","conditions":"if the junior accessory dwelling unit does not include a bathroom","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"owner occupancy of one dwelling on the property by at least one legal owner","entity":"property owner","conditions":"unless the property is owned by a governmental agency, land trust or housing organization","threshold":{"type":"quantity","value":1,"unit":"dwelling"}},{"action_type":"procedural","subject":"deed restriction recording and filing","entity":"property owner or applicant","conditions":"prior to issuance of a building permit for a junior accessory dwelling unit, in a form satisfactory to the city attorney and zoning administrator, recorded at the Santa Clara County Recorder's office and filed with the city","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"sale of the junior accessory dwelling unit separate from the single-family dwelling","entity":"deed restriction applicable to the property","conditions":"as required content of the recorded deed restriction","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"modifications to the junior accessory dwelling unit that would render the unit nonconforming","entity":"deed restriction applicable to the property","conditions":"as required content of the recorded deed restriction","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"renting the junior accessory dwelling unit for fewer than the minimum rental period","entity":"deed restriction applicable to the property","conditions":"as required content of the recorded deed restriction","threshold":{"type":"time","value":30,"unit":"days"}},{"action_type":"mandate","subject":"owner occupancy covenant for one dwelling on the lot by at least one legal owner","entity":"deed restriction applicable to the property","conditions":"unless the property is owned by a governmental agency, land trust or housing organization","threshold":{"type":"quantity","value":1,"unit":"dwelling"}}],"topics":["junior_accessory_dwelling_units","single_family_sites","size_limits","parking_exemptions","owner_occupancy","deed_restrictions"],"cross_references":[],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 11","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03ae-e687-7c31-a384-7b85193c6714
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.90PRAPJUACDWUN
+Section title: SEC. 36.12.90.
+Section subtitle: Provisions applicable to junior accessory dwelling units.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.90.
+
+## Provisions applicable to junior accessory dwelling units.
+
+A junior accessory dwelling unit may be permitted on a single-family residential site
+subject to the following requirements.
+
+JUNIOR ACCESSORY DWELLING UNIT REQUIREMENTS
+
+Minimum lot area
+
+No minimum.
+
+Gross floor area
+
+Maximum: Five hundred (500) square feet of floor area.
+
+Location of unit
+
+Must be contained entirely within the walls of a single-family dwelling.
+
+Required parking spaces
+
+None.
+
+Entrances
+
+A junior accessory dwelling unit must have a separate entrance from the primary dwelling
+unit. An interior entry between the primary dwelling unit and junior accessory dwelling
+unit may be allowed in addition to the separate entrance, but an interior entry is
+required if the junior accessory dwelling unit does not include a bathroom.
+
+Owner occupancy
+
+One (1) of the dwellings on the property must be occupied by at least one (1) legal
+owner of the property, unless the property is owned by a governmental agency, land
+trust or housing organization.
+
+Deed restriction
+
+Prior to issuance of a building permit for a junior accessory dwelling unit, a deed
+restriction, in a form satisfactory to the city attorney and zoning administrator,
+shall be recorded at the Santa Clara County Recorder's office and filed with the city.
+The deed restriction shall prohibit the sale of the junior accessory dwelling unit
+separate from the sale of the single-family dwelling, restrict any modifications to
+the junior accessory dwelling unit that would render the unit nonconforming, prohibit
+renting the unit for fewer than thirty (30) days and require that one (1) of the dwellings
+on the lot must be occupied by at least one (1) legal owner of the property, unless
+the property is owned by a governmental agency, land trust or housing organization.
+
+(Ord. No. 11.20, § 11, 11/10/20; Ord. No. 01.2024, § 9, 1/23/24.)
+
+_____
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"The section imposes substantive permitting conditions and procedural requirements for junior accessory dwelling units.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"junior accessory dwelling unit","entity":"property owner or applicant","conditions":"on a single-family residential site and subject to the listed requirements","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"minimum lot area","entity":"single-family residential site with a junior accessory dwelling unit","conditions":"for permitting a junior accessory dwelling unit under this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"gross floor area exceeding the maximum","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":"size","value":500,"unit":"square feet"}},{"action_type":"mandate","subject":"location of unit","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"required parking spaces","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":"quantity","value":0,"unit":"spaces"}},{"action_type":"mandate","subject":"separate entrance from the primary dwelling unit","entity":"junior accessory dwelling unit","conditions":"when permitted under this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"interior entry between the primary dwelling unit and junior accessory dwelling unit","entity":"property owner or applicant","conditions":"in addition to the required separate entrance","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"interior entry between the primary dwelling unit and junior accessory dwelling unit","entity":"junior accessory dwelling unit","conditions":"if the junior accessory dwelling unit does not include a bathroom","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"owner occupancy of one dwelling on the property by at least one legal owner","entity":"property owner","conditions":"unless the property is owned by a governmental agency, land trust or housing organization","threshold":{"type":"quantity","value":1,"unit":"dwelling"}},{"action_type":"procedural","subject":"deed restriction recording and filing","entity":"property owner or applicant","conditions":"prior to issuance of a building permit for a junior accessory dwelling unit, in a form satisfactory to the city attorney and zoning administrator, recorded at the Santa Clara County Recorder's office and filed with the city","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"sale of the junior accessory dwelling unit separate from the single-family dwelling","entity":"deed restriction applicable to the property","conditions":"as required content of the recorded deed restriction","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"modifications to the junior accessory dwelling unit that would render the unit nonconforming","entity":"deed restriction applicable to the property","conditions":"as required content of the recorded deed restriction","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"renting the junior accessory dwelling unit for fewer than the minimum rental period","entity":"deed restriction applicable to the property","conditions":"as required content of the recorded deed restriction","threshold":{"type":"time","value":30,"unit":"days"}},{"action_type":"mandate","subject":"owner occupancy covenant for one dwelling on the lot by at least one legal owner","entity":"deed restriction applicable to the property","conditions":"unless the property is owned by a governmental agency, land trust or housing organization","threshold":{"type":"quantity","value":1,"unit":"dwelling"}}],"topics":["junior_accessory_dwelling_units","single_family_sites","size_limits","parking_exemptions","owner_occupancy","deed_restrictions"],"cross_references":[],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 11","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+14,291

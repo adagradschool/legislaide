@@ -1,0 +1,68 @@
+{"provision_type":"preemption","action_type":"preempt","target_code":"Government Code Section 66321","regulatory_subject":"local standards for accessory dwelling unit size, setbacks, and height","regulatory_entity":"local agency","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"Notwithstanding subdivision (a), a local agency shall not establish by ordinance any of the following:"},"local_regulation_references":["a local agency may establish minimum and maximum unit size requirements for both attached and detached accessory dwelling units","a local agency shall not establish by ordinance any of the following","in compliance with all other local development standards","the height limitation in the local zoning ordinance that applies to the primary dwelling"],"thresholds":[{"type":"size","value":850,"unit":"square feet","description":"minimum maximum-size allowance a local agency must permit for an accessory dwelling unit with interior livable space"},{"type":"size","value":1000,"unit":"square feet","description":"minimum maximum-size allowance a local agency must permit for an accessory dwelling unit with more than one bedroom"},{"type":"size","value":800,"unit":"square feet","description":"minimum interior livable space that local size and development standards must allow for an accessory dwelling unit in the specified circumstance"},{"type":"distance","value":4,"unit":"feet","description":"side and rear yard setbacks that must be allowed for the specified 800-square-foot accessory dwelling unit"},{"type":"height","value":16,"unit":"feet","description":"minimum height allowance for a detached accessory dwelling unit on a lot with an existing or proposed single-family or multifamily dwelling unit"},{"type":"height","value":18,"unit":"feet","description":"minimum height allowance for a detached accessory dwelling unit near a major transit stop or high-quality transit corridor"},{"type":"distance","value":0.5,"unit":"mile walking distance","description":"maximum distance from a major transit stop or high-quality transit corridor for the 18-foot detached accessory dwelling unit rule"},{"type":"height","value":2,"unit":"feet","description":"additional height a local agency must allow to accommodate a roof pitch aligned with the primary dwelling unit"},{"type":"height","value":18,"unit":"feet","description":"minimum height allowance for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling"},{"type":"height","value":25,"unit":"feet","description":"maximum state-protected height allowance for an accessory dwelling unit attached to a primary dwelling, subject to the lower local primary-dwelling height limit"},{"type":"quantity","value":2,"unit":"stories","description":"maximum number of stories this provision does not require a local agency to exceed for an attached accessory dwelling unit"}],"summary":"This section preempts local ordinances from imposing ADU size and height limits more restrictive than the specified state minimum allowances."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0424-2c57-7bd1-bd17-26ee4e69ac0b
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 5.
+Chunk id: SB543_sec_5
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 5.
+Section 66321 of the Government Code is amended to read:
+66321.
+(a) Subject to subdivision (b), a local agency may establish minimum and maximum unit size requirements for both attached and detached accessory dwelling units.
+(b) Notwithstanding subdivision (a), a local agency shall not establish by ordinance any of the following:
+(1) A minimum square footage requirement for either an attached or detached accessory dwelling unit that prohibits an efficiency unit.
+(2) A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following:
+(A) Eight hundred fifty square feet of interior livable space.
+(B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.
+(3) Any requirement for a zoning clearance or separate zoning review or any other minimum or maximum size for an accessory dwelling unit, size based upon a percentage of the proposed or existing primary dwelling, or limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other
+local development standards.
+(4) Any height limitation that does not allow at least the following, as applicable:
+(A) A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.
+(B) A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit that is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor, as those terms are defined in Section 21155 of the Public Resources Code.
+A local agency shall also allow an additional two feet in height to
+accommodate a roof pitch on the accessory dwelling unit that is aligned with the roof pitch of the primary dwelling unit.
+(C) A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.
+(D) A height of 25 feet or the height limitation in the local zoning ordinance that applies to the primary dwelling, whichever is lower, for an accessory dwelling unit that is attached to a primary dwelling. This subparagraph shall not require a local agency to allow an accessory dwelling unit to exceed two stories.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"preemption","action_type":"preempt","target_code":"Government Code Section 66321","regulatory_subject":"local standards for accessory dwelling unit size, setbacks, and height","regulatory_entity":"local agency","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"Notwithstanding subdivision (a), a local agency shall not establish by ordinance any of the following:"},"local_regulation_references":["a local agency may establish minimum and maximum unit size requirements for both attached and detached accessory dwelling units","a local agency shall not establish by ordinance any of the following","in compliance with all other local development standards","the height limitation in the local zoning ordinance that applies to the primary dwelling"],"thresholds":[{"type":"size","value":850,"unit":"square feet","description":"minimum maximum-size allowance a local agency must permit for an accessory dwelling unit with interior livable space"},{"type":"size","value":1000,"unit":"square feet","description":"minimum maximum-size allowance a local agency must permit for an accessory dwelling unit with more than one bedroom"},{"type":"size","value":800,"unit":"square feet","description":"minimum interior livable space that local size and development standards must allow for an accessory dwelling unit in the specified circumstance"},{"type":"distance","value":4,"unit":"feet","description":"side and rear yard setbacks that must be allowed for the specified 800-square-foot accessory dwelling unit"},{"type":"height","value":16,"unit":"feet","description":"minimum height allowance for a detached accessory dwelling unit on a lot with an existing or proposed single-family or multifamily dwelling unit"},{"type":"height","value":18,"unit":"feet","description":"minimum height allowance for a detached accessory dwelling unit near a major transit stop or high-quality transit corridor"},{"type":"distance","value":0.5,"unit":"mile walking distance","description":"maximum distance from a major transit stop or high-quality transit corridor for the 18-foot detached accessory dwelling unit rule"},{"type":"height","value":2,"unit":"feet","description":"additional height a local agency must allow to accommodate a roof pitch aligned with the primary dwelling unit"},{"type":"height","value":18,"unit":"feet","description":"minimum height allowance for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling"},{"type":"height","value":25,"unit":"feet","description":"maximum state-protected height allowance for an accessory dwelling unit attached to a primary dwelling, subject to the lower local primary-dwelling height limit"},{"type":"quantity","value":2,"unit":"stories","description":"maximum number of stories this provision does not require a local agency to exceed for an attached accessory dwelling unit"}],"summary":"This section preempts local ordinances from imposing ADU size and height limits more restrictive than the specified state minimum allowances."}
+tokens used
+13,850

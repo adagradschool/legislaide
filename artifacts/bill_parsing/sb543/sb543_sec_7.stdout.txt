@@ -1,0 +1,63 @@
+{"provision_type":"operative","action_type":null,"target_code":"Government Code Section 66311.5","regulatory_subject":"fees, impact fees, and utility connection charges for accessory dwelling units and junior accessory dwelling units","regulatory_entity":"local agencies, special districts, and water corporations","defined_terms":[{"term":"impact fee","definition_summary":"Has the same meaning as \"fee\" in subdivision (b) of Section 66000, also includes fees specified in Section 66477, and excludes connection fees or capacity charges charged by a local agency, special district, or water corporation."}],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":null},"local_regulation_references":["An accessory dwelling unit or junior accessory dwelling unit shall not be considered by a local agency, special district, or water corporation to be a new residential use for purposes of calculating connection fees or capacity charges for utilities, including water and sewer service","A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less","a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge","a local agency, special district, or water corporation may require a new or separate utility connection directly between the accessory dwelling unit and the utility"],"thresholds":[{"type":"size","value":750,"unit":"square feet","description":"Maximum interior livable space for an accessory dwelling unit exempt from any impact fee"},{"type":"size","value":500,"unit":"square feet","description":"Maximum interior livable space for a junior accessory dwelling unit exempt from any impact fee"},{"type":"size","value":750,"unit":"square feet","description":"Accessory dwelling units with more than this interior livable space may be charged proportionate impact fees"},{"type":"size","value":500,"unit":"square feet","description":"An accessory dwelling unit or junior accessory dwelling unit with less than this interior livable space is treated as other residential construction that does not increase assessable space by 500 square feet for the referenced Education Code purpose"}],"summary":"This section sets rules for ADU and JADU fees by limiting impact fees and utility connection charges and requiring proportional charges in specified cases."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0425-de27-7e30-8cc4-746ebae8240f
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 7.
+Chunk id: SB543_sec_7
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 7.
+Section 66324 of the Government Code is amended and renumbered to read:
+66311.5.
+(a) Fees charged for the construction of accessory dwelling units or junior accessory dwelling units shall be determined in accordance with Chapter 5 (commencing with Section 66000) and Chapter 7 (commencing with Section 66012).
+(b) An accessory dwelling unit or junior accessory dwelling unit shall not be considered by a local agency, special district, or water corporation to be a new residential use for purposes of calculating connection fees or capacity charges for utilities, including water and sewer service, unless the unit was constructed with a new single-family dwelling.
+(c) (1) A local agency,
+special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less. Any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit.
+(2) For purposes of this subdivision, “impact fee” has the same meaning as the term “fee” is defined in subdivision (b) of Section 66000, except that it also includes fees specified in Section 66477. “Impact fee” does not include any connection fee or capacity charge charged by a local agency, special district, or water corporation.
+(3) For the purposes of this section and Section 17620 of the Education Code, an accessory dwelling unit or junior accessory dwelling unit that contains less than 500 square feet of interior livable space shall, for the purpose of subparagraph (C) of paragraph (1) of subdivision (a) of Section 17620 of the Education Code, be considered other residential construction that does not increase assessable space by 500 square feet.
+(d) For an accessory dwelling unit or a junior accessory dwelling unit described in paragraph (1) of subdivision (a) of Section 66323, a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity
+charge, unless the unit was constructed with a new single-family dwelling, or upon separate conveyance of the accessory dwelling unit pursuant to Section 66342.
+(e) For an accessory dwelling unit that is not described in paragraph (1) of subdivision (a) of Section 66323, a local agency, special district, or water corporation may require a new or separate utility connection directly between the accessory dwelling unit and the utility. Consistent with Section 66013, the connection may be subject to a connection fee or capacity charge that shall be proportionate to the burden of the proposed accessory dwelling unit, based upon either its square feet or the number of its drainage fixture unit (DFU) values, as defined in the Uniform Plumbing Code adopted and published by the International Association of Plumbing and Mechanical Officials, upon the
+water or sewer system. This fee or charge shall not exceed the reasonable cost of providing this service.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"operative","action_type":null,"target_code":"Government Code Section 66311.5","regulatory_subject":"fees, impact fees, and utility connection charges for accessory dwelling units and junior accessory dwelling units","regulatory_entity":"local agencies, special districts, and water corporations","defined_terms":[{"term":"impact fee","definition_summary":"Has the same meaning as \"fee\" in subdivision (b) of Section 66000, also includes fees specified in Section 66477, and excludes connection fees or capacity charges charged by a local agency, special district, or water corporation."}],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":null},"local_regulation_references":["An accessory dwelling unit or junior accessory dwelling unit shall not be considered by a local agency, special district, or water corporation to be a new residential use for purposes of calculating connection fees or capacity charges for utilities, including water and sewer service","A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less","a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge","a local agency, special district, or water corporation may require a new or separate utility connection directly between the accessory dwelling unit and the utility"],"thresholds":[{"type":"size","value":750,"unit":"square feet","description":"Maximum interior livable space for an accessory dwelling unit exempt from any impact fee"},{"type":"size","value":500,"unit":"square feet","description":"Maximum interior livable space for a junior accessory dwelling unit exempt from any impact fee"},{"type":"size","value":750,"unit":"square feet","description":"Accessory dwelling units with more than this interior livable space may be charged proportionate impact fees"},{"type":"size","value":500,"unit":"square feet","description":"An accessory dwelling unit or junior accessory dwelling unit with less than this interior livable space is treated as other residential construction that does not increase assessable space by 500 square feet for the referenced Education Code purpose"}],"summary":"This section sets rules for ADU and JADU fees by limiting impact fees and utility connection charges and requiring proportional charges in specified cases."}
+tokens used
+12,707

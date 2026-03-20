@@ -1,0 +1,216 @@
+{"provision_assessment":{"overall_conflict_risk":"high","reason":"The strongest textual conflict is the local cap of two detached ADUs on lots with an existing multifamily dwelling, where the bill expressly requires ministerial approval of up to eight. Other cited local sections generally track the bill or create narrower tensions that depend on cross-referenced state provisions or on how the city applies its general standards to the bill’s protected ADU/JADU categories."},"section_assessments":[{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.80PRAPSIMIACDWUN","relationship":"potential_conflict","confidence":"medium","reason":"This section imposes multiple fixed standards on single-family ADUs beyond the standards expressly listed in the bill for covered units. The tension is real, but the section’s own carveout for Section 36.12.95 and the absence of the cross-referenced state provisions make it unclear how broadly these requirements would still be applied to units protected by Section 66323.","bill_evidence":["\"A local agency shall not impose any objective development or design standard that is not authorized by this section\"","\"A local agency may impose the following conditions on the accessory dwelling unit:\"","\"A total floor area limitation of not more than 800 square feet of livable space.\""],"local_evidence":["\"an accessory dwelling unit is only allowed on a single-family residential site subject to the following requirements\"","\"One (1) space (covered or uncovered)\"","\"Shall have a separate entrance\"","\"Roof deck Prohibited.\""]},{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.95EX","relationship":"consistent","confidence":"high","reason":"This exceptions section largely mirrors the bill’s protected ADU categories by preserving 800-square-foot units, 150-square-foot ingress/egress expansions, and fire-safety-based setback treatment for interior conversions. On its face it removes local barriers rather than adding inconsistent ones.","bill_evidence":["\"may include an expansion of not more than 150 square feet\"","\"The side and rear setbacks are sufficient for fire and safety.\"","\"A total floor area limitation of not more than 800 square feet of livable space.\""],"local_evidence":["\"An attached or detached accessory dwelling unit no more than eight hundred (800) square feet in size\"","\"An expansion of no more than one hundred fifty (150) square feet\"","\"The side and rear setbacks must be sufficient for fire and safety.\""]},{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.75MANUUN","relationship":"conflict","confidence":"high","reason":"Subsection d directly conflicts with the bill. The bill requires ministerial approval of up to eight detached ADUs on a lot with an existing multifamily dwelling, but the local code allows only two. Both rules cannot operate as written for the same site type.","bill_evidence":["\"A local agency shall ministerially approve an application\"","\"On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units.\""],"local_evidence":["\"Not more than two (2) accessory dwelling units\"","\"on a lot that has an existing multi-family dwelling\""]},{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.90PRAPJUACDWUN","relationship":"potential_conflict","confidence":"medium","reason":"This section adds JADU-specific conditions such as owner-occupancy and deed restrictions that are not stated in the provided bill text. But the bill expressly incorporates separate JADU requirements in another article, so whether these local requirements are inconsistent depends on missing cross-referenced state-law context.","bill_evidence":["\"One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling\"","\"The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).\""],"local_evidence":["\"One (1) of the dwellings on the property must be occupied by at least one (1) legal owner\"","\"prohibit renting the unit for fewer than thirty (30) days\"","\"Maximum: Five hundred (500) square feet of floor area.\""]},{"section_id":"PTIITHCO_CH8BU_ARTIIGERE_DIV5PEPRACDWUN_S8.18.05REPR","relationship":"potential_conflict","confidence":"medium","reason":"The ministerial review framework generally aligns with the bill, but this section also allows applications to be \"approved or denied\" based on local \"applicable development requirements\" and delays final action when the primary dwelling is still pending. That may burden applications the bill says must be ministerially approved, but the actual inconsistency depends on what substantive local requirements remain valid under Section 66323.","bill_evidence":["\"a local agency shall ministerially approve an application for a building permit\"","\"with a proposed or existing single-family dwelling\"","\"A local agency shall not require, as a condition for ministerial approval\""],"local_evidence":["\"shall be reviewed ministerially and approved or denied\"","\"within sixty (60) days of submittal of a complete application\"","\"shall not take final action on the application for the accessory dwelling unit or junior accessory dwelling unit until the application for the new single-family dwelling is approved.\""]}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d042e-1aa6-71b3-ad7c-1173f27d3ac6
+--------
+user
+You are a careful legal analyst comparing one California state bill provision to a small set of municipal code sections.
+Return valid JSON only.
+Be conservative. Do not infer a conflict unless the local section text actually imposes, permits, or preserves something inconsistent with the bill provision.
+Use `less_restrictive_local_rule` when the local section is substantively more permissive than the bill, and the bill text appears to preserve that local flexibility.
+Use `more_restrictive_local_rule` when the local section is stricter than the bill but not clearly preempted by the provided bill text.
+Use `conflict` only when the bill and local rule cannot both operate as written.
+Use `potential_conflict` when the tension is real but depends on missing context or legal interpretation.
+Use `consistent` when the local section appears aligned with the bill.
+Use `irrelevant` when the section is not meaningfully related.
+For each assessed local section, cite short exact snippets from both the bill and the local section in `bill_evidence` and `local_evidence`.
+
+Input JSON:
+{
+  "bill_id": "SB543",
+  "chunk_id": "SB543_sec_6",
+  "section_label": "SEC. 6.",
+  "bill_summary": "This section requires ministerial local approval of specified ADU and JADU applications and limits the development standards and conditions a local agency may impose.",
+  "provision_type": "operative",
+  "action_type": "mandate",
+  "target_code": "Government Code Section 66323",
+  "regulatory_subject": "ministerial approval standards for accessory dwelling units and junior accessory dwelling units",
+  "regulatory_entity": "local agency",
+  "preemption_scope": {
+    "applies_to_charter_cities": false,
+    "declared_statewide_concern": false,
+    "allows_stricter_local_laws": false,
+    "allows_less_restrictive_local_laws": false,
+    "preemption_text": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a)."
+  },
+  "thresholds": [
+    {
+      "type": "quantity",
+      "value": 1,
+      "unit": "accessory dwelling unit per lot",
+      "description": "Maximum one accessory dwelling unit per lot with a proposed or existing single-family dwelling under paragraph (1)."
+    },
+    {
+      "type": "quantity",
+      "value": 1,
+      "unit": "junior accessory dwelling unit per lot",
+      "description": "Maximum one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling under paragraph (1)."
+    },
+    {
+      "type": "size",
+      "value": 150,
+      "unit": "square feet",
+      "description": "Maximum expansion beyond the existing accessory structure's physical dimensions, limited to ingress and egress."
+    },
+    {
+      "type": "distance",
+      "value": 4,
+      "unit": "feet",
+      "description": "Maximum side and rear yard setbacks for one detached new construction accessory dwelling unit on a lot with a proposed or existing single-family dwelling."
+    },
+    {
+      "type": "size",
+      "value": 800,
+      "unit": "square feet",
+      "description": "Maximum local floor area limitation for the detached accessory dwelling unit's livable space."
+    },
+    {
+      "type": "quantity",
+      "value": 1,
+      "unit": "accessory dwelling unit",
+      "description": "Minimum number of accessory dwelling units a local agency must allow within an existing multifamily dwelling."
+    },
+    {
+      "type": "percentage",
+      "value": 25,
+      "unit": "percent",
+      "description": "Maximum proportion of existing multifamily dwelling units that may be allowed as accessory dwelling units within existing nonlivable portions of the structure."
+    },
+    {
+      "type": "quantity",
+      "value": 8,
+      "unit": "detached accessory dwelling units",
+      "description": "Maximum number of detached accessory dwelling units on a lot with an existing multifamily dwelling, subject to not exceeding the number of existing units on the lot."
+    },
+    {
+      "type": "quantity",
+      "value": 2,
+      "unit": "detached accessory dwelling units",
+      "description": "Maximum number of detached accessory dwelling units on a lot with a proposed multifamily dwelling."
+    },
+    {
+      "type": "distance",
+      "value": 4,
+      "unit": "feet",
+      "description": "Maximum rear yard and side setbacks for detached accessory dwelling units on a lot with an existing or proposed multifamily dwelling."
+    },
+    {
+      "type": "time",
+      "value": 30,
+      "unit": "days",
+      "description": "Minimum rental term for an accessory dwelling unit created pursuant to this section must be longer than this period."
+    },
+    {
+      "type": "time",
+      "value": 5,
+      "unit": "years",
+      "description": "Maximum age of a percolation test that a local agency may require for an accessory dwelling unit connected to an onsite wastewater treatment system."
+    },
+    {
+      "type": "time",
+      "value": 10,
+      "unit": "years",
+      "description": "Maximum age of a recertified percolation test that a local agency may require for an accessory dwelling unit connected to an onsite wastewater treatment system."
+    }
+  ],
+  "bill_text": "SEC. 6.\nSection 66323 of the Government Code is amended to read:\n66323.\n(a) Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:\n(1) One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:\n(A) The accessory dwelling unit or junior accessory dwelling unit is within the\nproposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure and may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure. An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.\n(B) The space has exterior access from the proposed or existing single-family dwelling.\n(C) The side and rear setbacks are sufficient for fire and safety.\n(D) The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).\n(2) One detached, new construction, accessory dwelling unit that does not exceed four-foot side and rear yard\nsetbacks for a lot with a proposed or existing single-family dwelling.\nA local agency may impose the following conditions on the accessory dwelling unit:\n(A) A total floor area limitation of not more than 800 square feet of livable space.\n(B) A height limitation as provided in subparagraph (A), (B), or (C) of paragraph (4) of subdivision (b) of Section 66321, as applicable.\n(3) (A) Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space, including, but not limited to, storage rooms, boiler rooms, passageways, attics, basements, or garages, if each unit complies with state\nbuilding standards for dwellings.\n(B) A local agency shall allow at least one accessory dwelling unit within an existing multifamily dwelling and shall allow up to 25 percent of the existing multifamily dwelling units.\n(4) (A) (i) Multiple accessory dwelling units, not to exceed the number specified in clause (ii) or (iii), as applicable, that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling and are subject to a height limitation in subparagraph (A), (B), or (C) of paragraph (4) of subdivision (b) of Section 66321, as applicable, and rear yard and side setbacks of no more than four feet.\n(ii) On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units.\nHowever, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.\n(iii) On a lot with a proposed multifamily dwelling, not more than two detached accessory dwelling units.\n(B) If the existing multifamily dwelling has a rear or side setback of less than four feet, the local agency shall not require any modification of the existing multifamily dwelling as a condition of approving the application to construct an accessory dwelling unit that satisfies the requirements of this paragraph.\n(b) A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements\nof any of paragraphs (1) to (4), inclusive, of subdivision (a).\n(c) A local agency shall not require, as a condition for ministerial approval of a permit application for the creation of an accessory dwelling unit or a junior accessory dwelling unit, the correction of nonconforming zoning conditions.\n(d) The installation of fire sprinklers shall not be required in an accessory dwelling unit or a junior accessory dwelling unit if sprinklers are not required for the primary residence. The construction of an accessory dwelling unit or a junior accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing multifamily\ndwelling.\n(e) A local agency shall require that a rental of the accessory dwelling unit created pursuant to this section be for a term longer than 30 days.\n(f) A local agency may require, as part of the application for a permit to create an accessory dwelling unit connected to an onsite wastewater treatment system, a percolation test completed within the last five years, or, if the percolation test has been recertified, within the last 10 years.",
+  "candidate_sections": [
+    {
+      "section_id": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.80PRAPSIMIACDWUN",
+      "title": "SEC. 36.12.80.",
+      "subtitle": "Provisions applicable to single-family accessory dwelling units.",
+      "retrieval_score": 11.24324,
+      "matched_terms": [
+        "Accessory dwelling unit (ADU)",
+        "Dual urban opportunity housing site",
+        "Multi-family dwelling structure"
+      ],
+      "path": "municipal_code_markdown/2604-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-80prapsimiacdwun.md",
+      "body": "# SEC. 36.12.80.\n\n## Provisions applicable to single-family accessory dwelling units.\n\nExcept as provided in subsection 36.12.95 b., an accessory dwelling unit is only allowed on a single-family residential site\nsubject to the following requirements. All requirements of the underlying zoning district\nshall apply unless they are in conflict with this Section.\n\nSINGLE-FAMILY ACCESSORY DWELLING UNIT REQUIREMENTS\n\nMinimum lot area\n\nNo minimum.\n\nGross floor area\n\nMaximum: Eight hundred fifty (850) square feet for one (1) bedroom or fewer, and one\nthousand (1,000) square feet for two (2) bedrooms or more. Attached units shall not\nexceed fifty (50) percent of gross floor area of the existing primary unit.\n\nSetbacks\n\nFront\n\nConsistent with requirements of the underlying zone.\n\nSide\n\nFour (4) feet minimum.\n\nRear\n\nFour (4) feet minimum.\n\nHeight limit\n\nAttached unit ordetached unit\n\nFor 1- or 2-story structure: Twenty-eight (28) feet maximum, including a basement level.\n\nAbove an accessory structure\n\nFor 2-story structure: Twenty-eight (28) feet maximum if the accessory dwelling unit is proposed on the\nsecond story of an accessory structure.\n\nRequired parking spaces\n\nNo bedrooms\n\nNone.\n\nOne (1) or morebedrooms\n\nOne (1) space (covered or uncovered), which can be provided in a garage or carport\nor as tandem parking in a driveway. No parking is required if the accessory dwelling\nunit meets the provisions of Section 36.12.95.\n\nEntrances\n\nShall have a separate entrance from the primary dwelling unit provided as a side-hinged\ndoor per Section R311 of the California Residential Code. Internal access to the primary\ndwelling unit is permitted in addition to the separate entrance.\n\nStairs\n\nSetbacks. Staircases must comply with accessory dwelling unit minimum setbacks. No encroachments\ninto setbacks are permitted.\n\nEnclosed Staircase. Enclosed staircases are counted toward the gross floor area of an accessory dwelling\nunit.\n\nPorch, decks andbalconies and otheraccessory structures\n\nAt-grade patio or deck\n\nA covered, unenclosed porch at the entrance of an accessory dwelling unit is permitted\nin accordance with building and fire code requirements, where up to fifteen (15) square\nfeet does not count toward gross floor area of the unit. An uncovered deck must comply\nwith subsection 36.14.95 a.\n\nSecond-story balcony\n\nAttached unit. A balcony is permitted if compliant with Section 36.10.25 for balconies on the primary dwelling unit.\n\nDetached unit. A balcony is permitted on the front of the unit facing the primary home or street,\nthe side of the unit facing the interior yard of the property or, for corner lots,\non the street side yard of the unit facing the street. A balcony can face the rear\nproperty line only if compliant with Section 36.10.25 for balconies on the primary dwelling unit. The total square footage of all balconies\ncannot exceed seventy-five (75) square feet and must be a minimum distance of ten\n(10) feet from the rear property line, seven (7) feet from any side property line\nand four (4) feet from the street side property line.\n\nRoof deck\n\nProhibited.\n\nAccessory structures\n\nAll other accessory structures must comply with Section 36.12.50.\n\n(Ord. No. 11.20, \u00a7 9, 11/10/20; Ord. No. 01.2024, \u00a7 9, 1/23/24.)"
+    },
+    {
+      "section_id": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.95EX",
+      "title": "SEC. 36.12.95.",
+      "subtitle": "Exceptions.",
+      "retrieval_score": 10.724856,
+      "matched_terms": [
+        "Multi-family dwelling structure"
+      ],
+      "path": "municipal_code_markdown/2607-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-95ex.md",
+      "body": "# SEC. 36.12.95.\n\n## Exceptions.\n\na.\n\nParking exceptions. No parking space is required for an accessory dwelling unit if any of the following\nconditions are met:\n\n1.\n\nThe unit is located within one-half (1/2) mile walking distance of public transit.\n\n2.\n\nThe unit is located within an architecturally and historically significant historic\ndistrict.\n\n3.\n\nThe unit is part of the existing primary dwelling unit or an existing accessory structure.\n\n4.\n\nOn-street parking permits are required but not offered to the occupant of the accessory\ndwelling unit.\n\n5.\n\nThere is a car-share vehicle parking space located within one (1) block of the accessory\ndwelling unit.\n\n6.\n\nWhen an existing garage, carport or covered parking structure is demolished in conjunction\nwith the construction of an accessory dwelling unit or converted to an accessory dwelling\nunit, no replacement parking spaces shall be required.\n\nb.\n\nDevelopment standard exceptions.\n\n1.\n\nAn attached or detached accessory dwelling unit no more than eight hundred (800) square\nfeet in size with heights consistent with this Division and minimum side and rear\nsetbacks of four (4) feet shall be permitted regardless of any development standard\nthat would prevent construction of the unit, including, but not limited to, limits\non the front setback, lot coverage, floor area ratio, open space or detached accessory\ndwelling unit location.\n\n2.\n\nAn expansion of no more than one hundred fifty (150) square feet of an existing accessory\nstructure to accommodate ingress and egress shall be allowed when an accessory dwelling\nunit is otherwise within the existing space of an accessory structure or within the\nexisting space of an existing single-family dwelling.\n\n3.\n\nThe height and setback standards listed in Section 36.12.80 do not apply to accessory dwelling units located entirely within a single-family\ndwelling, nonlivable space of a multi-family dwelling structure, or accessory structure;\nor in the place of and to the same dimensions, including height, as an existing accessory\nstructure. The side and rear setbacks must be sufficient for fire and safety.\n\n4.\n\nUp to two (2) feet of roof eave may encroach into required setbacks in accordance\nwith building and fire codes.\n\n5.\n\nThe gross floor area for a single-family accessory dwelling unit may be exempt from\nthe subject parcel's maximum allowable floor area per the underlying zoning district,\nup to a maximum of eight hundred (800) square feet.\n\n(Ord. No. 11.20, \u00a7 12, 11/10/20; Ord. No. 01.2024, \u00a7 9, 1/23/24.)"
+    },
+    {
+      "section_id": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.75MANUUN",
+      "title": "SEC. 36.12.75.",
+      "subtitle": "Maximum number of units.",
+      "retrieval_score": 10.607348,
+      "matched_terms": [
+        "Accessory dwelling unit (ADU)",
+        "Junior accessory dwelling unit"
+      ],
+      "path": "municipal_code_markdown/2603-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-75manuun.md",
+      "body": "# SEC. 36.12.75.\n\n## Maximum number of units.\n\nAccessory dwelling units and/or a junior accessory dwelling unit are permitted on\na residential site as follows:\n\na.\n\nOne (1) accessory dwelling unit and one (1) junior accessory dwelling unit per lot\nwith a proposed or existing single-family dwelling subject to the provisions of Government\nCode Section 65852.2(A).\n\nb.\n\nOne (1) detached, new construction, accessory dwelling unit that does not exceed four\n(4) foot side- and rear-yard setbacks for a lot with a proposed or existing single-family\ndwelling. The accessory dwelling unit may be combined with a junior accessory dwelling\nunit.\n\nc.\n\nMultiple accessory dwelling units are allowed within the portions of existing multi-family\ndwelling structures that are not used as livable space, including, but not limited\nto, storage rooms, boiler rooms, passageways, attics, basements or garages, if each\nunit complies with Chapter 8 of the city code. At least one (1) accessory dwelling unit within an existing multi-family\ndwelling is allowed, and up to twenty-five (25) percent of the existing multi-family\ndwelling units are allowed.\n\nd.\n\nNot more than two (2) accessory dwelling units that are located on a lot that has\nan existing multi-family dwelling are allowed to be detached from that multi-family\ndwelling subject to a height limit in compliance with Section 36.12.85 and four (4) foot rear yard and side setbacks.\n\n(Ord. No. 11.20, \u00a7 8, 11/10/20; Ord. No. 4.22, \u00a7 11, 4/12/22; Ord. No. 01.2024, \u00a7 9, 1/23/24.)"
+    },
+    {
+      "section_id": "PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.90PRAPJUACDWUN",
+      "title": "SEC. 36.12.90.",
+      "subtitle": "Provisions applicable to junior accessory dwelling units.",
+      "retrieval_score": 10.016906,
+      "matched_terms": [
+        "Accessory dwelling unit (ADU)",
+        "Dual urban opportunity housing site",
+        "Junior accessory dwelling unit",
+        "Multi-family dwelling structure"
+      ],
+      "path": "municipal_code_markdown/2606-ptiithco-ch36zo-artivrezo-div10acdwun-s36-12-90prapjuacdwun.md",
+      "body": "# SEC. 36.12.90.\n\n## Provisions applicable to junior accessory dwelling units.\n\nA junior accessory dwelling unit may be permitted on a single-family residential site\nsubject to the following requirements.\n\nJUNIOR ACCESSORY DWELLING UNIT REQUIREMENTS\n\nMinimum lot area\n\nNo minimum.\n\nGross floor area\n\nMaximum: Five hundred (500) square feet of floor area.\n\nLocation of unit\n\nMust be contained entirely within the walls of a single-family dwelling.\n\nRequired parking spaces\n\nNone.\n\nEntrances\n\nA junior accessory dwelling unit must have a separate entrance from the primary dwelling\nunit. An interior entry between the primary dwelling unit and junior accessory dwelling\nunit may be allowed in addition to the separate entrance, but an interior entry is\nrequired if the junior accessory dwelling unit does not include a bathroom.\n\nOwner occupancy\n\nOne (1) of the dwellings on the property must be occupied by at least one (1) legal\nowner of the property, unless the property is owned by a governmental agency, land\ntrust or housing organization.\n\nDeed restriction\n\nPrior to issuance of a building permit for a junior accessory dwelling unit, a deed\nrestriction, in a form satisfactory to the city attorney and zoning administrator,\nshall be recorded at the Santa Clara County Recorder's office and filed with the city.\nThe deed restriction shall prohibit the sale of the junior accessory dwelling unit\nseparate from the sale of the single-family dwelling, restrict any modifications to\nthe junior accessory dwelling unit that would render the unit nonconforming, prohibit\nrenting the unit for fewer than thirty (30) days and require that one (1) of the dwellings\non the lot must be occupied by at least one (1) legal owner of the property, unless\nthe property is owned by a governmental agency, land trust or housing organization.\n\n(Ord. No. 11.20, \u00a7 11, 11/10/20; Ord. No. 01.2024, \u00a7 9, 1/23/24.)\n\n_____"
+    },
+    {
+      "section_id": "PTIITHCO_CH8BU_ARTIIGERE_DIV5PEPRACDWUN_S8.18.05REPR",
+      "title": "SEC. 8.18.05.",
+      "subtitle": "Review process.",
+      "retrieval_score": 8.720075,
+      "matched_terms": [
+        "Accessory dwelling unit (ADU)",
+        "Junior accessory dwelling unit"
+      ],
+      "path": "municipal_code_markdown/0523-ptiithco-ch8bu-artiigere-div5pepracdwun-s8-18-05repr.md",
+      "body": "# SEC. 8.18.05.\n\n## Review process.\n\nDevelopment of an accessory dwelling unit or a junior accessory dwelling unit, as\ndefined in Division 10 of Chapter 36 of the city code, that meets and complies with all applicable development requirements\nshall be reviewed ministerially and approved or denied through the building permit\nprocess within sixty (60) days of submittal of a complete application and payment\nof all required permit fees as adopted in the city's master fee schedule.\n\na.\n\nIf the permit application for an accessory dwelling unit or junior accessory dwelling\nunit is submitted with a permit application to create a new single-family dwelling\non a lot, the chief building official, or their designee, shall not take final action\non the application for the accessory dwelling unit or junior accessory dwelling unit\nuntil the application for the new single-family dwelling is approved.\n\nb.\n\nOccupancy of the accessory dwelling unit or junior accessory dwelling unit shall not\nbe allowed until the chief building official, or their designee, approves occupancy\nof the primary dwelling.\n\nc.\n\nIf a single-family accessory dwelling unit is proposed to be constructed to replace\nan existing detached garage or accessory structure, then a demolition permit for the\ndetached garage or accessory structure must be issued at the same time as the building\npermit for the new accessory dwelling unit.\n\n(Ord. No. 9.2025, \u00a7 6(Exh. B), 9/9/25.)"
+    }
+  ]
+}
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+Plan update
+  → Review the bill text and identify the operative limits and preserved local flexibility in Section 66323.
+  • Compare each candidate municipal section against the bill text and classify the relationship conservatively.
+  • Produce the required JSON with evidence snippets from both sources.
+exec
+/bin/zsh -lc "printf '%s
+' 'Reviewing the bill limits against each cited municipal section. I’m mapping only textually supported conflicts or alignments and will keep the classifications conservative.'" in /Users/ada/fun/legislaide succeeded in 0ms:
+Reviewing the bill limits against each cited municipal section. I’m mapping only textually supported conflicts or alignments and will keep the classifications conservative.
+exec
+/bin/zsh -lc "rg -n \"Section 66323|36\\.12\\.80|36\\.12\\.95|36\\.12\\.75|36\\.12\\.90|8\\.18\\.05\" -S ." in /Users/ada/fun/legislaide succeeded in 38ms:
+./municipal_code_markdown/3418-ptiithco-ch48flma-artvvi-s48-18-05vi.md:3:url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTIITHCO_CH48FLMA_ARTVVI_S48.18.05VI"
+./municipal_code_markdown/3418-ptiithco-ch48flma-artvvi-s48-18-05vi.md:4:node_id: "PTIITHCO_CH48FLMA_ARTVVI_S48.18.05VI"
+./municipal_code_markdown/3418-ptiithco-ch48flma-artvvi-s48-18-05vi.md:5:title: "SEC. 48.18.05."
+./municipal_code_markdown/3418-ptiithco-ch48flma-artvvi-s48-18-05vi.md:12:# SEC. 48.18.05.
+exec
+/bin/zsh -lc "printf '%s
+' 'I’ve isolated the likely tension points. The main issue is whether any local section adds fixed limits or process conditions beyond the bill’s expressly authorized standards for the covered ADU/JADU categories.'" in /Users/ada/fun/legislaide succeeded in 0ms:
+I’ve isolated the likely tension points. The main issue is whether any local section adds fixed limits or process conditions beyond the bill’s expressly authorized standards for the covered ADU/JADU categories.
+codex
+{"provision_assessment":{"overall_conflict_risk":"high","reason":"The strongest textual conflict is the local cap of two detached ADUs on lots with an existing multifamily dwelling, where the bill expressly requires ministerial approval of up to eight. Other cited local sections generally track the bill or create narrower tensions that depend on cross-referenced state provisions or on how the city applies its general standards to the bill’s protected ADU/JADU categories."},"section_assessments":[{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.80PRAPSIMIACDWUN","relationship":"potential_conflict","confidence":"medium","reason":"This section imposes multiple fixed standards on single-family ADUs beyond the standards expressly listed in the bill for covered units. The tension is real, but the section’s own carveout for Section 36.12.95 and the absence of the cross-referenced state provisions make it unclear how broadly these requirements would still be applied to units protected by Section 66323.","bill_evidence":["\"A local agency shall not impose any objective development or design standard that is not authorized by this section\"","\"A local agency may impose the following conditions on the accessory dwelling unit:\"","\"A total floor area limitation of not more than 800 square feet of livable space.\""],"local_evidence":["\"an accessory dwelling unit is only allowed on a single-family residential site subject to the following requirements\"","\"One (1) space (covered or uncovered)\"","\"Shall have a separate entrance\"","\"Roof deck Prohibited.\""]},{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.95EX","relationship":"consistent","confidence":"high","reason":"This exceptions section largely mirrors the bill’s protected ADU categories by preserving 800-square-foot units, 150-square-foot ingress/egress expansions, and fire-safety-based setback treatment for interior conversions. On its face it removes local barriers rather than adding inconsistent ones.","bill_evidence":["\"may include an expansion of not more than 150 square feet\"","\"The side and rear setbacks are sufficient for fire and safety.\"","\"A total floor area limitation of not more than 800 square feet of livable space.\""],"local_evidence":["\"An attached or detached accessory dwelling unit no more than eight hundred (800) square feet in size\"","\"An expansion of no more than one hundred fifty (150) square feet\"","\"The side and rear setbacks must be sufficient for fire and safety.\""]},{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.75MANUUN","relationship":"conflict","confidence":"high","reason":"Subsection d directly conflicts with the bill. The bill requires ministerial approval of up to eight detached ADUs on a lot with an existing multifamily dwelling, but the local code allows only two. Both rules cannot operate as written for the same site type.","bill_evidence":["\"A local agency shall ministerially approve an application\"","\"On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units.\""],"local_evidence":["\"Not more than two (2) accessory dwelling units\"","\"on a lot that has an existing multi-family dwelling\""]},{"section_id":"PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.90PRAPJUACDWUN","relationship":"potential_conflict","confidence":"medium","reason":"This section adds JADU-specific conditions such as owner-occupancy and deed restrictions that are not stated in the provided bill text. But the bill expressly incorporates separate JADU requirements in another article, so whether these local requirements are inconsistent depends on missing cross-referenced state-law context.","bill_evidence":["\"One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling\"","\"The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).\""],"local_evidence":["\"One (1) of the dwellings on the property must be occupied by at least one (1) legal owner\"","\"prohibit renting the unit for fewer than thirty (30) days\"","\"Maximum: Five hundred (500) square feet of floor area.\""]},{"section_id":"PTIITHCO_CH8BU_ARTIIGERE_DIV5PEPRACDWUN_S8.18.05REPR","relationship":"potential_conflict","confidence":"medium","reason":"The ministerial review framework generally aligns with the bill, but this section also allows applications to be \"approved or denied\" based on local \"applicable development requirements\" and delays final action when the primary dwelling is still pending. That may burden applications the bill says must be ministerially approved, but the actual inconsistency depends on what substantive local requirements remain valid under Section 66323.","bill_evidence":["\"a local agency shall ministerially approve an application for a building permit\"","\"with a proposed or existing single-family dwelling\"","\"A local agency shall not require, as a condition for ministerial approval\""],"local_evidence":["\"shall be reviewed ministerially and approved or denied\"","\"within sixty (60) days of submittal of a complete application\"","\"shall not take final action on the application for the accessory dwelling unit or junior accessory dwelling unit until the application for the new single-family dwelling is approved.\""]}]}
+tokens used
+41,597

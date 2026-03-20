@@ -1,0 +1,90 @@
+{"section_role":"definitions","section_role_reason":"The section primarily defines terms used within this division and does not impose substantive standards.","defined_terms":[{"term":"Attached unit","definition_summary":"An accessory dwelling unit created by adding new floor area that is attached to at least one primary dwelling."},{"term":"Detached unit","definition_summary":"An accessory dwelling unit created by adding a new structure that is detached from any primary dwelling."},{"term":"Dual urban opportunity housing site","definition_summary":"An R1-zoned lot containing two primary dwelling units and/or created through an urban lot split."},{"term":"Multi-family dwelling structure","definition_summary":"A residential structure or attached group of structures with two or more dwelling units, such as duplexes, apartments, condominiums, rowhouses, and townhouses, designed for independent occupancy by multiple families."},{"term":"Multi-family interior unit","definition_summary":"An accessory dwelling unit created within part of an existing multi-family dwelling structure that was not previously livable space."},{"term":"Multi-family residential site","definition_summary":"A site containing one or more multi-family dwelling structures or more than one single-family home in a zone permitting single-family or multi-family uses."},{"term":"Single-family interior unit","definition_summary":"An accessory dwelling unit created within part of an existing single-family residence or within an existing accessory structure on a single-family residential site."},{"term":"Single-family residential site","definition_summary":"A site containing one single-family home, including a lot within a small-lot single-family development, in a zone permitting single-family or multi-family uses."}],"regulatory_actions":[],"topics":["accessory_dwelling_unit_definitions","attached_and_detached_units","multi_family_residential_sites","single_family_residential_sites","urban_lot_split_sites"],"cross_references":[{"target_raw":"this division","target_canonical":{"kind":"internal","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"The section states that the listed definitions apply for purposes of this division."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 5","date":"11/10/20"},{"ordinance":"Ord. No. 4.22","section_ref":"§ 10","date":"4/12/22"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03b1-e5bc-7cb2-aac3-2d5f9440a1a6
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.65ACDWUNJUACDWUNDE
+Section title: SEC. 36.12.65.
+Section subtitle: Accessory dwelling unit and junior accessory dwelling unit definitions.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.65.
+
+## Accessory dwelling unit and junior accessory dwelling unit definitions.
+
+For the purposes of this division, the following definitions shall apply:
+
+Attached unit. An accessory dwelling unit created by the addition of new floor area which is attached
+to at least one (1) primary dwelling.
+
+Detached unit. An accessory dwelling unit created by the addition of a new structure which is detached
+from any primary dwelling.
+
+Dual urban opportunity housing site. An R1-zoned lot which contains two (2) primary dwelling units and/or was created
+through an urban lot split.
+
+Multi-family dwelling structure. A residential structure or group of attached structures with two (2) or more dwelling
+units, including, but not limited to, duplexes, triplexes, fourplexes, apartments,
+condominiums, rowhouses and townhouses. Multi-family dwelling structures are designed
+such that multiple families are living independently of each other.
+
+Multi-family interior unit. An accessory dwelling unit created within a portion of an existing multi-family dwelling
+structure that was not previously used as livable space.
+
+Multi-family residential site. A site containing one (1) or more multi-family dwelling structures or more than one
+(1) single-family home in a zone that permits single-family or multi-family uses.
+
+Single-family interior unit. An accessory dwelling unit created within a portion of an existing single-family
+residence or within an existing accessory structure on a single-family residential
+site.
+
+Single-family residential site. A site containing one (1) single-family home, including a lot within a small-lot,
+single-family development, in a zone that permits single-family or multi-family uses.
+
+(Ord. No. 11.20, § 5, 11/10/20; Ord. No. 4.22, § 10, 4/12/22.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"definitions","section_role_reason":"The section primarily defines terms used within this division and does not impose substantive standards.","defined_terms":[{"term":"Attached unit","definition_summary":"An accessory dwelling unit created by adding new floor area that is attached to at least one primary dwelling."},{"term":"Detached unit","definition_summary":"An accessory dwelling unit created by adding a new structure that is detached from any primary dwelling."},{"term":"Dual urban opportunity housing site","definition_summary":"An R1-zoned lot containing two primary dwelling units and/or created through an urban lot split."},{"term":"Multi-family dwelling structure","definition_summary":"A residential structure or attached group of structures with two or more dwelling units, such as duplexes, apartments, condominiums, rowhouses, and townhouses, designed for independent occupancy by multiple families."},{"term":"Multi-family interior unit","definition_summary":"An accessory dwelling unit created within part of an existing multi-family dwelling structure that was not previously livable space."},{"term":"Multi-family residential site","definition_summary":"A site containing one or more multi-family dwelling structures or more than one single-family home in a zone permitting single-family or multi-family uses."},{"term":"Single-family interior unit","definition_summary":"An accessory dwelling unit created within part of an existing single-family residence or within an existing accessory structure on a single-family residential site."},{"term":"Single-family residential site","definition_summary":"A site containing one single-family home, including a lot within a small-lot single-family development, in a zone permitting single-family or multi-family uses."}],"regulatory_actions":[],"topics":["accessory_dwelling_unit_definitions","attached_and_detached_units","multi_family_residential_sites","single_family_residential_sites","urban_lot_split_sites"],"cross_references":[{"target_raw":"this division","target_canonical":{"kind":"internal","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"The section states that the listed definitions apply for purposes of this division."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 5","date":"11/10/20"},{"ordinance":"Ord. No. 4.22","section_ref":"§ 10","date":"4/12/22"}]}
+tokens used
+12,791

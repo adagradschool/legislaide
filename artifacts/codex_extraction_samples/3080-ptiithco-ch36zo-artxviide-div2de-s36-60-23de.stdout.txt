@@ -1,0 +1,76 @@
+{"section_role":"definitions","section_role_reason":"This section only defines zoning terms and does not impose substantive operative rules.","defined_terms":[{"term":"Junior accessory dwelling unit","definition_summary":"A unit no larger than 500 square feet, with an efficiency kitchen, located entirely within the walls of a single-family dwelling, and permitted to have separate or shared sanitation facilities."},{"term":"Junkyard","definition_summary":"A place where waste, discarded, or salvaged materials are bought, sold, exchanged, baled, packed, disassembled, or handled, including wrecking and salvaged-material yards, but excluding such uses when conducted entirely within a completely enclosed building and excluding pawn shops, used furniture and household equipment establishments, used cars in operative condition, and salvaged materials incidental to manufacturing operations."}],"regulatory_actions":[{"action_type":"define","subject":"junior accessory dwelling unit","entity":"zoning code users","conditions":"when applying this chapter's terminology","threshold":{"type":"size","value":500,"unit":"square feet"}},{"action_type":"define","subject":"junkyard","entity":"zoning code users","conditions":"when applying this chapter's terminology","threshold":{"type":null,"value":null,"unit":null}}],"topics":["definitions","junior_accessory_dwelling_unit","junkyard","residential_units","salvage_materials","zoning_terms"],"cross_references":[],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 18.13","section_ref":"§ 1","date":"12/10/13"},{"ordinance":"Ord. No. 11.20","section_ref":"§ 20","date":"11/10/20"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03a0-9399-7030-9381-dde10da3d98d
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE XVII. — DEFINITIONS > DIVISION 2. — DEFINITIONS
+
+Section ID: PTIITHCO_CH36ZO_ARTXVIIDE_DIV2DE_S36.60.23DE
+Section title: SEC. 36.60.23.
+Section subtitle: Definitions
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.60.23.
+
+## Definitions
+
+Junior accessory dwelling unit. A unit that is no more than five hundred (500) square feet in size, includes an efficiency
+kitchen, which includes a cooking facility with appliances and a food preparation
+counter and storage cabinets, is contained entirely within the walls of a single-family
+dwelling and may include separate sanitation facilities or may share sanitation facilities
+with the single-family dwelling.
+
+Junkyard. A place where waste, discarded or salvaged materials are bought, sold, exchanged,
+baled, packed, disassembled or handled, including auto wrecking yards, house wrecking
+yards, used lumber yards and places or yards for storage of salvaged house wrecking
+and structural steel materials and equipment; but not including such places where
+such uses are conducted entirely within a completely enclosed building, and not including
+pawn shops and establishments for the sale, purchase or storage of used furniture
+and household equipment, used cars in operative condition or salvaged materials incidental
+to manufacturing operations.
+
+(Ord. No. 18.13, § 1, 12/10/13; Ord. No. 11.20, § 20, 11/10/20.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"definitions","section_role_reason":"This section only defines zoning terms and does not impose substantive operative rules.","defined_terms":[{"term":"Junior accessory dwelling unit","definition_summary":"A unit no larger than 500 square feet, with an efficiency kitchen, located entirely within the walls of a single-family dwelling, and permitted to have separate or shared sanitation facilities."},{"term":"Junkyard","definition_summary":"A place where waste, discarded, or salvaged materials are bought, sold, exchanged, baled, packed, disassembled, or handled, including wrecking and salvaged-material yards, but excluding such uses when conducted entirely within a completely enclosed building and excluding pawn shops, used furniture and household equipment establishments, used cars in operative condition, and salvaged materials incidental to manufacturing operations."}],"regulatory_actions":[{"action_type":"define","subject":"junior accessory dwelling unit","entity":"zoning code users","conditions":"when applying this chapter's terminology","threshold":{"type":"size","value":500,"unit":"square feet"}},{"action_type":"define","subject":"junkyard","entity":"zoning code users","conditions":"when applying this chapter's terminology","threshold":{"type":null,"value":null,"unit":null}}],"topics":["definitions","junior_accessory_dwelling_unit","junkyard","residential_units","salvage_materials","zoning_terms"],"cross_references":[],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 18.13","section_ref":"§ 1","date":"12/10/13"},{"ordinance":"Ord. No. 11.20","section_ref":"§ 20","date":"11/10/20"}]}
+tokens used
+12,088

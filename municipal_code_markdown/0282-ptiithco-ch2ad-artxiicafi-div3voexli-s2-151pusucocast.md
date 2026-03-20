@@ -1,0 +1,44 @@
+---
+row: 282
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTIITHCO_CH2AD_ARTXIICAFI_DIV3VOEXLI_S2.151PUSUCOCAST"
+node_id: "PTIITHCO_CH2AD_ARTXIICAFI_DIV3VOEXLI_S2.151PUSUCOCAST"
+title: "SEC. 2.151."
+subtitle: "Public subsidy of cost of campaign statements."
+node_type: "section"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# SEC. 2.151.
+
+## Public subsidy of cost of campaign statements.
+
+a.
+
+As part of the city elective process, candidates have the opportunity to publish a
+two hundred (200) word statement in the voter pamphlet published by the county registrar
+of voters. The cost of publishing that statement for each candidate has risen dramatically
+over the last number of years in order to enable the registrar to publish the pamphlet
+in the languages that are spoken by significant portions of the voters in the county.
+
+b.
+
+The city has adopted a program whereby a candidate who, at the time of filing nomination
+papers, elects to be bound by the voluntary expenditure limit, is eligible for the
+city to pay a portion of their cost of a candidate's statement, should they elect
+to prepare and submit one. Upon the candidate paying five hundred dollars ($500) toward
+the statement, at the time of filing nomination papers, the city will cover the cost
+of the balance of the two hundred (200) word statement.
+
+c.
+
+In each election cycle, the furnishing of this program by the city is contingent upon
+a budget appropriation made as part of the election year budget process. The city
+clerk is required to advise candidates whether or not the program is available at
+the time they pull their nomination papers and whether the program is available in
+whole or in part. As part of the budget process, the city council shall direct the
+city clerk relative to the level of support that will be offered, up to the maximum
+of the entire cost of the candidate's two hundred (200) word statement, minus five
+hundred dollars ($500).
+
+(Ord. No. 4.06, 4/25/06; Ord. No. 8.16, § 1, 6/14/16.)

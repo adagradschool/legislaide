@@ -1,0 +1,102 @@
+{"section_role":"operative","section_role_reason":"The section establishes permissive and dimensional requirements for multi-family accessory dwelling units.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"accessory dwelling units on a multi-family residential site","entity":"property owners or applicants","conditions":"except as provided in subsection 36.12.95 b.; subject to the listed requirements","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"underlying zoning district requirements","entity":"multi-family accessory dwelling units on a multi-family residential site","conditions":"all underlying zoning district requirements apply unless they conflict with this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"minimum lot area","entity":"multi-family accessory dwelling units","conditions":"no minimum lot area is required","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"gross floor area for a detached accessory dwelling unit","entity":"detached multi-family accessory dwelling units","conditions":"maximum gross floor area","threshold":{"type":"size","value":1200,"unit":"square feet"}},{"action_type":"mandate","subject":"front setback for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"must be consistent with the required setbacks of the underlying zoning district","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"side setback for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"minimum side setback","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"mandate","subject":"rear setback for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"minimum rear setback","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"mandate","subject":"height limit for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"for a 1- or 2-story structure, including a basement level","threshold":{"type":"height","value":28,"unit":"feet"}},{"action_type":"exempt","subject":"required parking spaces","entity":"multi-family accessory dwelling units","conditions":"no parking spaces are required","threshold":{"type":"quantity","value":0,"unit":"spaces"}}],"topics":["accessory_dwelling_units","multi_family_residential","dimensional_standards","setbacks","height_limits","parking_requirements"],"cross_references":[{"target_raw":"subsection 36.12.95 b.","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Identifies an exception to when accessory dwelling units may be permitted on a multi-family residential site."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 10","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03ae-7c65-7323-90f5-27fef3d08be5
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.85PRAPMUMIACDWUN
+Section title: SEC. 36.12.85.
+Section subtitle: Provisions applicable to multi-family accessory dwelling units.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.85.
+
+## Provisions applicable to multi-family accessory dwelling units.
+
+Except as provided in subsection 36.12.95 b., accessory dwelling unit(s) may be permitted on a multi-family residential site
+subject to the following requirements. All requirements of the underlying zoning district
+shall apply unless they are in conflict with this Section.
+
+MULTI-FAMILY ACCESSORY DWELLING UNIT REQUIREMENTS
+
+Minimum lot area
+
+No minimum.
+
+Gross floor area
+
+Maximum: One thousand two hundred (1,200) square feet for a detached accessory dwelling
+unit.
+
+Setbacks
+
+Detached unit
+
+Front
+
+Consistent with the required setbacks of the underlying zoning district.
+
+Side
+
+Four (4) feet minimum.
+
+Rear
+
+Four (4) feet minimum.
+
+Height limit
+
+Detached unit
+
+For a 1- or 2-story structure: Twenty-eight (28) feet maximum, including a basement level.
+
+Required parking spaces
+
+None.
+
+(Ord. No. 11.20, § 10, 11/10/20; Ord. No. 01.2024, § 9, 1/23/24.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"The section establishes permissive and dimensional requirements for multi-family accessory dwelling units.","defined_terms":[],"regulatory_actions":[{"action_type":"permit","subject":"accessory dwelling units on a multi-family residential site","entity":"property owners or applicants","conditions":"except as provided in subsection 36.12.95 b.; subject to the listed requirements","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"underlying zoning district requirements","entity":"multi-family accessory dwelling units on a multi-family residential site","conditions":"all underlying zoning district requirements apply unless they conflict with this section","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"exempt","subject":"minimum lot area","entity":"multi-family accessory dwelling units","conditions":"no minimum lot area is required","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"gross floor area for a detached accessory dwelling unit","entity":"detached multi-family accessory dwelling units","conditions":"maximum gross floor area","threshold":{"type":"size","value":1200,"unit":"square feet"}},{"action_type":"mandate","subject":"front setback for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"must be consistent with the required setbacks of the underlying zoning district","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"side setback for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"minimum side setback","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"mandate","subject":"rear setback for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"minimum rear setback","threshold":{"type":"distance","value":4,"unit":"feet"}},{"action_type":"mandate","subject":"height limit for a detached unit","entity":"detached multi-family accessory dwelling units","conditions":"for a 1- or 2-story structure, including a basement level","threshold":{"type":"height","value":28,"unit":"feet"}},{"action_type":"exempt","subject":"required parking spaces","entity":"multi-family accessory dwelling units","conditions":"no parking spaces are required","threshold":{"type":"quantity","value":0,"unit":"spaces"}}],"topics":["accessory_dwelling_units","multi_family_residential","dimensional_standards","setbacks","height_limits","parking_requirements"],"cross_references":[{"target_raw":"subsection 36.12.95 b.","target_canonical":{"kind":"section","chapter":"36","article":null,"division":null,"section":"36.12.95","range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Identifies an exception to when accessory dwelling units may be permitted on a multi-family residential site."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 10","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+12,844

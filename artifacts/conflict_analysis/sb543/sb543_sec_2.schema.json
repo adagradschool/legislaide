@@ -1,0 +1,87 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "provision_assessment",
+    "section_assessments"
+  ],
+  "properties": {
+    "provision_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "overall_conflict_risk",
+        "reason"
+      ],
+      "properties": {
+        "overall_conflict_risk": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unclear"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "section_assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "section_id",
+          "relationship",
+          "confidence",
+          "reason",
+          "bill_evidence",
+          "local_evidence"
+        ],
+        "properties": {
+          "section_id": {
+            "type": "string"
+          },
+          "relationship": {
+            "type": "string",
+            "enum": [
+              "conflict",
+              "potential_conflict",
+              "consistent",
+              "less_restrictive_local_rule",
+              "more_restrictive_local_rule",
+              "unclear",
+              "irrelevant"
+            ]
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "bill_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "local_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{"section_role":"operative","section_role_reason":"This section sets binding review timing and permit sequencing rules for ADU and JADU applications.","defined_terms":[],"regulatory_actions":[{"action_type":"procedural","subject":"review and approval or denial of accessory dwelling unit and junior accessory dwelling unit development applications","entity":"city permitting authority","conditions":"when the unit meets all applicable development requirements, the application is complete, and all required permit fees have been paid","threshold":{"type":"time","value":60,"unit":"days"}},{"action_type":"prohibit","subject":"final action on an accessory dwelling unit or junior accessory dwelling unit permit application","entity":"chief building official or designee","conditions":"if the accessory dwelling unit or junior accessory dwelling unit permit application is submitted with a permit application to create a new single-family dwelling on the lot, until the new single-family dwelling application is approved","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"occupancy of an accessory dwelling unit or junior accessory dwelling unit","entity":"property owner or occupant","conditions":"until the chief building official or designee approves occupancy of the primary dwelling","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"issuance of a demolition permit for an existing detached garage or accessory structure","entity":"city permitting authority","conditions":"if a single-family accessory dwelling unit is proposed to replace an existing detached garage or accessory structure; the demolition permit must be issued at the same time as the building permit for the new accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}}],"topics":["adu_review_process","ministerial_approval","permit_timing","concurrent_applications","occupancy_restrictions","demolition_permits"],"cross_references":[{"target_raw":"Division 10 of Chapter 36 of the city code","target_canonical":{"kind":"container","chapter":"36","article":null,"division":"10","section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Identifies where accessory dwelling unit and junior accessory dwelling unit are defined."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 9.2025","section_ref":"§ 6(Exh. B)","date":"9/9/25"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d039f-8b4a-7801-aad3-53e2141d4525
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 8 — BUILDINGS > ARTICLE II. — GENERAL REGULATIONS > DIVISION 5. — PERMIT PROCEDURES FOR ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH8BU_ARTIIGERE_DIV5PEPRACDWUN_S8.18.05REPR
+Section title: SEC. 8.18.05.
+Section subtitle: Review process.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 8.18.05.
+
+## Review process.
+
+Development of an accessory dwelling unit or a junior accessory dwelling unit, as
+defined in Division 10 of Chapter 36 of the city code, that meets and complies with all applicable development requirements
+shall be reviewed ministerially and approved or denied through the building permit
+process within sixty (60) days of submittal of a complete application and payment
+of all required permit fees as adopted in the city's master fee schedule.
+
+a.
+
+If the permit application for an accessory dwelling unit or junior accessory dwelling
+unit is submitted with a permit application to create a new single-family dwelling
+on a lot, the chief building official, or their designee, shall not take final action
+on the application for the accessory dwelling unit or junior accessory dwelling unit
+until the application for the new single-family dwelling is approved.
+
+b.
+
+Occupancy of the accessory dwelling unit or junior accessory dwelling unit shall not
+be allowed until the chief building official, or their designee, approves occupancy
+of the primary dwelling.
+
+c.
+
+If a single-family accessory dwelling unit is proposed to be constructed to replace
+an existing detached garage or accessory structure, then a demolition permit for the
+detached garage or accessory structure must be issued at the same time as the building
+permit for the new accessory dwelling unit.
+
+(Ord. No. 9.2025, § 6(Exh. B), 9/9/25.)
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"This section sets binding review timing and permit sequencing rules for ADU and JADU applications.","defined_terms":[],"regulatory_actions":[{"action_type":"procedural","subject":"review and approval or denial of accessory dwelling unit and junior accessory dwelling unit development applications","entity":"city permitting authority","conditions":"when the unit meets all applicable development requirements, the application is complete, and all required permit fees have been paid","threshold":{"type":"time","value":60,"unit":"days"}},{"action_type":"prohibit","subject":"final action on an accessory dwelling unit or junior accessory dwelling unit permit application","entity":"chief building official or designee","conditions":"if the accessory dwelling unit or junior accessory dwelling unit permit application is submitted with a permit application to create a new single-family dwelling on the lot, until the new single-family dwelling application is approved","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"occupancy of an accessory dwelling unit or junior accessory dwelling unit","entity":"property owner or occupant","conditions":"until the chief building official or designee approves occupancy of the primary dwelling","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"issuance of a demolition permit for an existing detached garage or accessory structure","entity":"city permitting authority","conditions":"if a single-family accessory dwelling unit is proposed to replace an existing detached garage or accessory structure; the demolition permit must be issued at the same time as the building permit for the new accessory dwelling unit","threshold":{"type":null,"value":null,"unit":null}}],"topics":["adu_review_process","ministerial_approval","permit_timing","concurrent_applications","occupancy_restrictions","demolition_permits"],"cross_references":[{"target_raw":"Division 10 of Chapter 36 of the city code","target_canonical":{"kind":"container","chapter":"36","article":null,"division":"10","section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"definitional","context":"Identifies where accessory dwelling unit and junior accessory dwelling unit are defined."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 9.2025","section_ref":"§ 6(Exh. B)","date":"9/9/25"}]}
+tokens used
+12,851

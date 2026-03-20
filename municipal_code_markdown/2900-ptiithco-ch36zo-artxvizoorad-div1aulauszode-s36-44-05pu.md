@@ -1,0 +1,20 @@
+---
+row: 2900
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTIITHCO_CH36ZO_ARTXVIZOORAD_DIV1AULAUSZODE_S36.44.05PU"
+node_id: "PTIITHCO_CH36ZO_ARTXVIZOORAD_DIV1AULAUSZODE_S36.44.05PU"
+title: "SEC. 36.44.05."
+subtitle: "Purpose."
+node_type: "section"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# SEC. 36.44.05.
+
+## Purpose.
+
+This section identifies the city official or body responsible for reviewing and making
+decisions on land use and development permits as well as amendments to precise plans,
+the general plan, the zoning map and this chapter.
+
+(Ord. No. 18.13, § 1, 12/10/13.)

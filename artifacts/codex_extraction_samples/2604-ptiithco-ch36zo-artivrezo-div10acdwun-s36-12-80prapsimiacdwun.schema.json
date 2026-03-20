@@ -1,0 +1,335 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "section_role",
+    "section_role_reason",
+    "defined_terms",
+    "regulatory_actions",
+    "topics",
+    "cross_references",
+    "savings_clause",
+    "ordinance_history"
+  ],
+  "properties": {
+    "section_role": {
+      "type": "string",
+      "enum": [
+        "operative",
+        "definitions",
+        "scope",
+        "mixed"
+      ]
+    },
+    "section_role_reason": {
+      "type": "string"
+    },
+    "defined_terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term",
+          "definition_summary"
+        ],
+        "properties": {
+          "term": {
+            "type": "string"
+          },
+          "definition_summary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "regulatory_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action_type",
+          "subject",
+          "entity",
+          "conditions",
+          "threshold"
+        ],
+        "properties": {
+          "action_type": {
+            "type": "string",
+            "enum": [
+              "mandate",
+              "prohibit",
+              "permit",
+              "tax",
+              "exempt",
+              "define",
+              "procedural"
+            ]
+          },
+          "subject": {
+            "type": "string"
+          },
+          "entity": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "string"
+          },
+          "threshold": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "value",
+              "unit"
+            ],
+            "properties": {
+              "type": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "distance",
+                      "fee",
+                      "time",
+                      "size",
+                      "quantity",
+                      "height"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "unit": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cross_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target_raw",
+          "target_canonical",
+          "target_node_ids",
+          "relationship",
+          "context"
+        ],
+        "properties": {
+          "target_raw": {
+            "type": "string"
+          },
+          "target_canonical": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "chapter",
+              "article",
+              "division",
+              "section",
+              "range_start",
+              "range_end",
+              "jurisdiction"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "section",
+                  "container",
+                  "range",
+                  "internal",
+                  "external",
+                  "unknown"
+                ]
+              },
+              "chapter": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "article": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "division": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "section": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "range_start": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "range_end": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "jurisdiction": {
+                "type": "string",
+                "enum": [
+                  "municipal",
+                  "state",
+                  "federal",
+                  "external",
+                  "unknown"
+                ]
+              }
+            }
+          },
+          "target_node_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "relationship": {
+            "type": "string",
+            "enum": [
+              "definitional",
+              "procedural",
+              "conditional",
+              "exemptive"
+            ]
+          },
+          "context": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "savings_clause": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "present",
+        "text",
+        "scope"
+      ],
+      "properties": {
+        "present": {
+          "type": "boolean"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "state",
+                "federal",
+                "both"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "ordinance_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ordinance",
+          "section_ref",
+          "date"
+        ],
+        "properties": {
+          "ordinance": {
+            "type": "string"
+          },
+          "section_ref": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

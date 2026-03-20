@@ -1,0 +1,91 @@
+{"section_role":"operative","section_role_reason":"The section sets utility-related requirements, exemptions, and service-capacity limits for accessory dwelling units.","defined_terms":[{"term":"DFU","definition_summary":"Abbreviation for drainage fixture unit values used as a basis for proportionate connection or capacity charges."}],"regulatory_actions":[{"action_type":"procedural","subject":"new or separate utility connection, including a separate sewer lateral","entity":"accessory dwelling unit applicant","conditions":"Except as provided in subsection b. below, an accessory dwelling unit may be required to have a new or separate utility connection between the accessory dwelling unit and the utility.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"connection fee or capacity charge","entity":"utility or charging authority","conditions":"Except as provided in subsection b. below, a connection fee or capacity charge may be charged if it is proportionate to the accessory dwelling unit's size in square feet or its drainage fixture unit values.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"separate electric and water meters","entity":"second unit/accessory dwelling unit applicant","conditions":"Separate electric and water meters are required for the second unit.","threshold":{"type":"quantity","value":2,"unit":"meters"}},{"action_type":"exempt","subject":"new or separate utility connection and associated connection or capacity fees or charges","entity":"junior accessory dwelling units and accessory dwelling units converted from the existing space of a single-family dwelling or accessory structure","conditions":"Applies when the accessory dwelling unit is a junior accessory dwelling unit or is converted from existing space of a single-family dwelling or accessory structure.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"utility extensions","entity":"persons installing or extending utilities for accessory dwelling units","conditions":"All utility extensions shall be placed underground.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"permitting an accessory dwelling unit","entity":"accessory dwelling unit applicant","conditions":"No accessory dwelling unit shall be permitted if it is determined that there is not adequate water or sewer service to the property.","threshold":{"type":null,"value":null,"unit":null}}],"topics":["accessory_dwelling_units","utility_connections","connection_fees","separate_meters","underground_utilities","water_sewer_capacity"],"cross_references":[{"target_raw":"subsection b. below","target_canonical":{"kind":"internal","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Creates an exception to the separate utility connection and fee provisions in subsection a."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 16","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d03b1-8e22-7ed2-8a3b-6849d7fca8f4
+--------
+user
+You are a legal analyst extracting structured data from municipal code sections.
+Return valid JSON only. Do not include markdown fences or explanatory text.
+Be conservative. Do not invent resolved citations.
+Use `section_role` to classify the section:
+- `operative`: direct legal requirements, prohibitions, permissions, procedures, thresholds
+- `definitions`: mostly defines terms
+- `scope`: introductory or umbrella section describing scope, applicability, or what following sections cover
+- `mixed`: substantial combination of the above
+For pure `definitions` or `scope` sections, `regulatory_actions` may be empty unless the section imposes a real operative rule.
+For cross references, preserve the citation exactly in `target_raw` and also emit a canonical citation object in `target_canonical`.
+Do not invent node ids. Leave `target_node_ids` empty unless the cited node id is literally obvious from the section text.
+Use `target_canonical.kind` for the citation shape and populate chapter/division/section/range fields when the citation text supports them.
+Use `jurisdiction` = `municipal` for city-code citations, `state` for state-law citations, `federal` for federal citations, `external` for other external materials, and `unknown` when unclear.
+
+Context: CHAPTER 36 — ZONING > ARTICLE IV. — RESIDENTIAL ZONES > DIVISION 10. — ACCESSORY DWELLING UNITS
+
+Section ID: PTIITHCO_CH36ZO_ARTIVREZO_DIV10ACDWUN_S36.12.115UT
+Section title: SEC. 36.12.115.
+Section subtitle: Utilities.
+
+Extract this schema exactly:
+{
+  "section_role": "operative|definitions|scope|mixed",
+  "section_role_reason": "one short sentence",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "regulatory_actions": [{"action_type": "mandate|prohibit|permit|tax|exempt|define|procedural", "subject": "what is regulated", "entity": "who is subject", "conditions": "when this applies", "threshold": {"type": "distance|fee|time|size|quantity|height|null", "value": null, "unit": null}}],
+  "topics": ["1-6 short free-form snake_case topical labels inferred from the section"],
+  "cross_references": [{"target_raw": "exact citation text", "target_canonical": {"kind": "section|container|range|internal|external|unknown", "chapter": "number or null", "article": "identifier or null", "division": "number or null", "section": "section number or null", "range_start": "section number or null", "range_end": "section number or null", "jurisdiction": "municipal|state|federal|external|unknown"}, "target_node_ids": ["best-effort node ids if literally obvious"], "relationship": "definitional|procedural|conditional|exemptive", "context": "why referenced"}],
+  "savings_clause": {"present": true/false, "text": "verbatim clause or null", "scope": "state|federal|both|null"},
+  "ordinance_history": [{"ordinance": "Ord. No. X", "section_ref": "exact section reference as written, or empty string if none is stated", "date": "M/D/YY"}]
+}
+
+Section text:
+# SEC. 36.12.115.
+
+## Utilities.
+
+a.
+
+Except as provided in subsection b. below, an accessory dwelling unit may be required
+to have a new or separate utility connection, including a separate sewer lateral,
+between the accessory dwelling unit and the utility. A connection fee or capacity
+charge may be charged that is proportionate to the size in square feet of the accessory
+dwelling unit or its drainage fixture unit (DFU) values. Separate electric and water
+meters shall be required for the second unit.
+
+b.
+
+Junior accessory dwelling units and accessory dwelling units converted from the existing
+space of a single-family dwelling or accessory structure are exempt from any requirement
+to install a new or separate utility connection and to pay any associated connection
+or capacity fees or charges.
+
+c.
+
+All utility extensions shall be placed underground.
+
+d.
+
+No accessory dwelling unit shall be permitted if it is determined that there is not
+adequate water or sewer service to the property.
+
+(Ord. No. 11.20, § 16, 11/10/20; Ord. No. 01.2024, § 9, 1/23/24.)
+
+Editor's note—
+Ord. No. 01.2024, § 9, adopted Jan. 23, 2024, repealed the former § 36.12.115, and
+enacted a new § 36.12.115 as set out herein. The former § 36.12.115 pertained to fire
+sprinklers and derived from Ord. No. 11.20,§ 15, adopted Nov. 10, 2020.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"section_role":"operative","section_role_reason":"The section sets utility-related requirements, exemptions, and service-capacity limits for accessory dwelling units.","defined_terms":[{"term":"DFU","definition_summary":"Abbreviation for drainage fixture unit values used as a basis for proportionate connection or capacity charges."}],"regulatory_actions":[{"action_type":"procedural","subject":"new or separate utility connection, including a separate sewer lateral","entity":"accessory dwelling unit applicant","conditions":"Except as provided in subsection b. below, an accessory dwelling unit may be required to have a new or separate utility connection between the accessory dwelling unit and the utility.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"permit","subject":"connection fee or capacity charge","entity":"utility or charging authority","conditions":"Except as provided in subsection b. below, a connection fee or capacity charge may be charged if it is proportionate to the accessory dwelling unit's size in square feet or its drainage fixture unit values.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"separate electric and water meters","entity":"second unit/accessory dwelling unit applicant","conditions":"Separate electric and water meters are required for the second unit.","threshold":{"type":"quantity","value":2,"unit":"meters"}},{"action_type":"exempt","subject":"new or separate utility connection and associated connection or capacity fees or charges","entity":"junior accessory dwelling units and accessory dwelling units converted from the existing space of a single-family dwelling or accessory structure","conditions":"Applies when the accessory dwelling unit is a junior accessory dwelling unit or is converted from existing space of a single-family dwelling or accessory structure.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"mandate","subject":"utility extensions","entity":"persons installing or extending utilities for accessory dwelling units","conditions":"All utility extensions shall be placed underground.","threshold":{"type":null,"value":null,"unit":null}},{"action_type":"prohibit","subject":"permitting an accessory dwelling unit","entity":"accessory dwelling unit applicant","conditions":"No accessory dwelling unit shall be permitted if it is determined that there is not adequate water or sewer service to the property.","threshold":{"type":null,"value":null,"unit":null}}],"topics":["accessory_dwelling_units","utility_connections","connection_fees","separate_meters","underground_utilities","water_sewer_capacity"],"cross_references":[{"target_raw":"subsection b. below","target_canonical":{"kind":"internal","chapter":null,"article":null,"division":null,"section":null,"range_start":null,"range_end":null,"jurisdiction":"municipal"},"target_node_ids":[],"relationship":"conditional","context":"Creates an exception to the separate utility connection and fee provisions in subsection a."}],"savings_clause":{"present":false,"text":null,"scope":null},"ordinance_history":[{"ordinance":"Ord. No. 11.20","section_ref":"§ 16","date":"11/10/20"},{"ordinance":"Ord. No. 01.2024","section_ref":"§ 9","date":"1/23/24"}]}
+tokens used
+14,854

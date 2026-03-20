@@ -1,0 +1,31 @@
+---
+row: 84
+url: "https://library.municode.com/CA/Mountain_View/codes/Code_of_Ordinances?nodeId=PTITHCH_ARTIXAPBOCO_S904MECH"
+node_id: "PTITHCH_ARTIXAPBOCO_S904MECH"
+title: "Section 904."
+subtitle: "Meetings; chairman."
+node_type: "section"
+source_format: "jsonl"
+source_file: "MountainViewCACodeofOrdinancesEXPORT20260316.jsonl"
+---
+
+# Section 904.
+
+## Meetings; chairman.
+
+As soon as practicable, following the first day of January of every year, each of
+such boards and commissions shall organize by electing one of its members to serve
+as presiding officer at the pleasure of such board or commission. Each board or commission
+shall hold such regular and special meetings as such board or commission may require.
+All proceedings shall be open to the public.
+
+The affirmative or negative vote of a majority of the entire membership of such board
+or commission shall be necessary for it to take any action, except to adjourn.
+
+The city manager shall designate a secretary for the recording of minutes for each
+of such boards and commissions, who shall keep a record of its proceedings and transactions.
+Each board or commission may prescribe its own rules and regulations which shall be
+consistent with this Charter and copies of which shall be kept on file in the office
+of the city clerk where they shall be available for public inspection. Each shall
+have the same power as the council to compel the attendance of witnesses, to examine
+them under oath and to compel the production of evidence before it.

@@ -1,0 +1,67 @@
+{"provision_type":"operative","action_type":"prohibit","target_code":"Government Code Section 66311.7","regulatory_subject":"permitting of previously unpermitted accessory dwelling units and junior accessory dwelling units","regulatory_entity":"local agency","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"a local agency shall not deny a permit for an unpermitted accessory dwelling unit or an unpermitted junior accessory dwelling unit that was constructed before January 1, 2020, due to either of the following: ... The accessory dwelling unit or junior accessory dwelling unit does not comply with this article or Article 3 (commencing with Section 66333), as applicable, or any local ordinance regulating accessory dwelling units or junior accessory dwelling units."},"local_regulation_references":["a local agency shall not deny a permit","any local ordinance regulating accessory dwelling units or junior accessory dwelling units","A local agency shall inform the public about the provisions of this section through public information resources, including permit checklists and the local agency’s internet website","an inspector from the local agency may inspect the unit","the local agency shall not penalize an applicant","shall approve necessary permits"],"thresholds":[{"type":"date","value":20200101,"unit":"date","description":"Eligibility threshold for protections and fee limits applies to previously unpermitted accessory dwelling units and junior accessory dwelling units constructed before January 1, 2020"}],"summary":"This section bars local agencies from denying permits for certain pre-2020 unpermitted ADUs and JADUs based on specified code or local-ordinance noncompliance, with limited health-and-safety exceptions, notice duties, fee limits, and correction-permit requirements."}
+
+STDERR:
+OpenAI Codex v0.115.0 (research preview)
+--------
+workdir: /Users/ada/fun/legislaide
+model: gpt-5.4
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 019d0426-b28e-7311-ba3a-0a030d87b816
+--------
+user
+You are a legal analyst parsing a California state bill into structured provisions.
+Return valid JSON only. Be conservative and do not invent obligations or preemption effects.
+Classify the chunk by its legal role in the bill. A chunk may be mostly definitions, mostly operative, or mostly preemption/applicability.
+Use `provision_type = finding` for legislative findings or intent, `definition` when the chunk primarily defines terms, `operative` for direct legal requirements, `applicability` for scope/application statements, `preemption` for local-override rules, `effective_date` for timing/boilerplate timing, `severability` for severability, and `other` otherwise.
+Use `action_type = preempt` only when the chunk overrides or supersedes local law or authority.
+For `preemption_scope`, mark booleans only when the text clearly supports them. Otherwise use false.
+For thresholds, only include values that are explicit in the text.
+
+Bill: SB-543 Accessory dwelling units and junior accessory dwelling units. (2025-2026)
+Chunk label: SEC. 9.
+Chunk id: SB543_sec_9
+
+Return this schema exactly:
+{
+  "provision_type": "finding|definition|operative|applicability|preemption|severability|effective_date|other",
+  "action_type": "mandate|prohibit|permit|preempt|define|amend|repeal|null",
+  "target_code": "Government Code Section ... or null",
+  "regulatory_subject": "short description or null",
+  "regulatory_entity": "short description or null",
+  "defined_terms": [{"term": "...", "definition_summary": "..."}],
+  "preemption_scope": {"applies_to_charter_cities": true/false, "declared_statewide_concern": true/false, "allows_stricter_local_laws": true/false, "allows_less_restrictive_local_laws": true/false, "preemption_text": "verbatim text or null"},
+  "local_regulation_references": ["verbatim snippets about local ordinances, local agencies, local authority, or conflicting local law"],
+  "thresholds": [{"type": "distance|fee|time|size|quantity|height|percentage|date|null", "value": null, "unit": null, "description": "what the threshold limits"}],
+  "summary": "one concise sentence"
+}
+
+Chunk text:
+SEC. 9.
+Section 66332 of the Government Code is amended and renumbered to read:
+66311.7.
+(a) Notwithstanding any other law, and except as otherwise provided in subdivision (b), a local agency shall not deny a permit for an unpermitted accessory dwelling unit or an unpermitted junior accessory dwelling unit that was constructed before January 1, 2020, due to either of the following:
+(1) The accessory dwelling unit or junior accessory dwelling unit is in violation of building standards pursuant to Article 1 (commencing with Section 17960) of Chapter 5 of Part 1.5 of Division 13 of the Health and Safety Code.
+(2) The accessory dwelling unit or junior accessory dwelling unit does not comply with this article or
+Article 3 (commencing with Section 66333), as applicable, or any local ordinance regulating accessory dwelling units or junior accessory dwelling units.
+(b) Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.
+(c) This section shall not apply to a building that is deemed substandard pursuant to Section 17920.3 of the Health and Safety Code.
+(d) A local agency shall inform the public about the provisions of this section through public
+information resources, including permit checklists and the local agency’s internet website, which shall include both of the following:
+(1) A checklist of the conditions specified in Section 17920.3 of the Health and Safety Code that would deem a building substandard.
+(2) Informing homeowners that, before submitting an application for a permit, the homeowner may obtain a confidential third-party code inspection from a licensed contractor to determine the unit’s existing condition or potential scope of building improvements before submitting an application for a permit.
+(e) A homeowner applying for a permit for a previously unpermitted accessory dwelling unit or junior accessory dwelling unit constructed before
+January 1, 2020, shall not be required to pay impact fees or connection or capacity charges except when utility infrastructure is required to comply with Section 17920.3 of the Health and Safety Code and when the fee is authorized by subdivision (e) of Section 66311.5.
+(f) Subject to subdivision (c), upon receiving an application to permit a previously unpermitted accessory dwelling unit or junior accessory dwelling unit constructed before January 1, 2020, an inspector from the local agency may inspect the unit for compliance with health and safety standards and provide recommendations to comply with health and safety standards necessary to obtain a permit. If the inspector finds noncompliance with health and safety standards, the local agency shall not penalize an applicant for having the unpermitted accessory dwelling unit or junior accessory dwelling
+unit and shall approve necessary permits to correct noncompliance with health and safety standards.
+
+mcp: playwright starting
+mcp: playwright ready
+mcp startup: ready: playwright
+codex
+{"provision_type":"operative","action_type":"prohibit","target_code":"Government Code Section 66311.7","regulatory_subject":"permitting of previously unpermitted accessory dwelling units and junior accessory dwelling units","regulatory_entity":"local agency","defined_terms":[],"preemption_scope":{"applies_to_charter_cities":false,"declared_statewide_concern":false,"allows_stricter_local_laws":false,"allows_less_restrictive_local_laws":false,"preemption_text":"a local agency shall not deny a permit for an unpermitted accessory dwelling unit or an unpermitted junior accessory dwelling unit that was constructed before January 1, 2020, due to either of the following: ... The accessory dwelling unit or junior accessory dwelling unit does not comply with this article or Article 3 (commencing with Section 66333), as applicable, or any local ordinance regulating accessory dwelling units or junior accessory dwelling units."},"local_regulation_references":["a local agency shall not deny a permit","any local ordinance regulating accessory dwelling units or junior accessory dwelling units","A local agency shall inform the public about the provisions of this section through public information resources, including permit checklists and the local agency’s internet website","an inspector from the local agency may inspect the unit","the local agency shall not penalize an applicant","shall approve necessary permits"],"thresholds":[{"type":"date","value":20200101,"unit":"date","description":"Eligibility threshold for protections and fee limits applies to previously unpermitted accessory dwelling units and junior accessory dwelling units constructed before January 1, 2020"}],"summary":"This section bars local agencies from denying permits for certain pre-2020 unpermitted ADUs and JADUs based on specified code or local-ordinance noncompliance, with limited health-and-safety exceptions, notice duties, fee limits, and correction-permit requirements."}
+tokens used
+12,884
